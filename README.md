@@ -4,7 +4,7 @@ L'intelligenza artificiale di **YT Manager AI**, l'app per iPhone e Mac che da u
 Gira tutta sui propri dispositivi, senza server.
 
 - **Qui** stanno l'AI e i modelli che le servono.
-- **L'app** sta in [CanaliAI](https://github.com/cipherdesk007-max/CanaliAI).
+- **L'app** sta in [YT-Manager-AI](https://github.com/cipherdesk007-max/YT-Manager-AI).
 
 ![Disegni fatti dall'AI dell'app](immagini/disegni.jpg)
 
