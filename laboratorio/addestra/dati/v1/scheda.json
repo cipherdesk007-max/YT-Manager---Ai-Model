@@ -1,0 +1,50 @@
+{
+ "versione": "v1",
+ "righe": {
+  "train": 152,
+  "dev": 17
+ },
+ "per_lavoro": {
+  "train": {
+   "autore": 18,
+   "chat_no": 14,
+   "chat_si": 28,
+   "porta3": 34,
+   "porta4": 38,
+   "riparatore": 10,
+   "spiegatore": 10
+  },
+  "dev": {
+   "autore": 1,
+   "chat_no": 2,
+   "chat_si": 5,
+   "porta3": 6,
+   "porta4": 2,
+   "spiegatore": 1
+  }
+ },
+ "origine": "Risposte scritte da Qwen/Qwen3.6-35B-A3B (revisione 345d467b117d1fd5eda9b879a5988de9ae5f47a7, file unsloth UD-IQ3_S), modello aperto, su frasi di Wikipedia in italiano (dump 20231101), filtrate da training/fatti/maestro.py. Usata nell'addestramento del 27/12/2026. Nessuna risposta scritta da Claude o a mano; istruzioni e guida al maestro scritte da noi.",
+ "licenza": "Testi degli esempi: CC BY-SA 4.0 (contengono frasi di Wikipedia). Modello che ha scritto le risposte: Apache 2.0.",
+ "impronte": {
+  "train.jsonl": "8afb8be8a5990c6ab0cf63386eb95c3aef40d41c589ac691faaad05978f4e4ee",
+  "dev.jsonl": "25bb229c15dd53f2b83db0082496b708e356fde65ff2606a73248064f0bd1a30"
+ },
+ "indirizzi": {
+  "train.jsonl": "https://raw.githubusercontent.com/cipherdesk007-max/canaliai/f058bca83f42fbaeee591011c11297e62e92e1da/training/fatti/maestro/train.jsonl",
+  "dev.jsonl": "https://raw.githubusercontent.com/cipherdesk007-max/canaliai/f058bca83f42fbaeee591011c11297e62e92e1da/training/fatti/maestro/dev.jsonl"
+ },
+ "genitore": null,
+ "esclusi": [
+  "training/data/seed-*"
+ ],
+ "eccezioni": {
+  "train riga 20:": "richiesta in chat sui vulcani, stesso argomento di un tema della vecchia prova automatica (temi_prova.json), non di P1, P1b, P5 o dell'esame passo per passo. Resta perche' v1 e' la copia esatta di quello che e' stato usato il 27/12",
+  "train riga 35:": "stesso esempio due volte (riga 25): c'era gia' il 27/12",
+  "train riga 115:": "stesso esempio due volte (riga 67): c'era gia' il 27/12"
+ },
+ "limiti": [
+  "Le istruzioni della chat sono quelle vecchie (l'app si chiamava CanaliAI): oggi l'app ne usa altre. Per la chat serve v2.",
+  "Pochi esempi: 42 di chat e 72 di porta fra quelli per imparare.",
+  "Con questi dati, il 27/12, l'esame P5 NON e' passato."
+ ]
+}

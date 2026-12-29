@@ -57,6 +57,7 @@ I testi delle licenze sono in [`licenze/`](licenze) e nella release. Quella dell
 
 | Cartella | Contenuto |
 |---|---|
+| [`laboratorio/`](laboratorio/LEGGIMI.md) | L'app per far gareggiare due modelli (Sala gara), l'esame da 280 domande, il quaderno per addestrare su una scheda grafica gratuita, i dati e l'ultimo adattatore provato, che non ha passato l'esame |
 | `ai.json` | La versione in uso, letta dall'app |
 | `strumenti/` | Il programma che copia i modelli nella release, con revisioni fisse e impronte controllate |
 | `licenze/` | I testi delle licenze |

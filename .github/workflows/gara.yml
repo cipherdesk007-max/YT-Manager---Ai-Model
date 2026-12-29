@@ -1,0 +1,61 @@
+# La gara fra il modello base e un adattatore, con l'esame generale (laboratorio/esame-generale). Una macchina per categoria, poi si uniscono i risultati.
+# Parte con un ramo gara/**: il risultato torna in quel ramo, in risultati/. Non promuove niente e non tocca ai.json.
+name: Gara
+on:
+  push:
+    branches: ["gara/**"]
+    paths-ignore: ["risultati/**"]
+permissions:
+  contents: read
+env:
+  ESAME: esame-generale/esami/esame-20261229.jsonl
+  ADATTATORE: addestra/adattatore-27-12/adattatore-maestro-27-12.gguf
+  ESITO: "non ha passato l'esame P5"
+jobs:
+  categoria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        c: [ragionamento, programmazione, logica, memoria, precisione, nuovi, sicurezza]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Motore (llama.cpp, versione fissa)
+        run: |
+          git clone -q --depth 1 --branch b12397 https://github.com/ggml-org/llama.cpp "$RUNNER_TEMP/l"
+          cmake -S "$RUNNER_TEMP/l" -B "$RUNNER_TEMP/b" -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF > /dev/null
+          cmake --build "$RUNNER_TEMP/b" --target llama-server -j 4 > "$RUNNER_TEMP/b.log" 2>&1 || { tail -40 "$RUNNER_TEMP/b.log"; exit 1; }
+      - name: Modello base
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cd "$RUNNER_TEMP"; gh release download modelli-1 -R "$GITHUB_REPOSITORY" -p 'mac-testo4b-Qwen3.5-4B-Q4_K_M.gguf.*'
+          cat mac-testo4b-Qwen3.5-4B-Q4_K_M.gguf.0* > base.gguf; rm mac-testo4b-*; ls -l base.gguf; sha256sum base.gguf
+      - name: Gara
+        working-directory: laboratorio
+        run: |
+          "$RUNNER_TEMP/b/bin/llama-server" -m "$RUNNER_TEMP/base.gguf" --lora "$ADATTATORE" --lora-init-without-apply -c 8192 -np 1 -t 4 --jinja --host 127.0.0.1 --port 8080 > "$RUNNER_TEMP/s.log" 2>&1 &
+          for i in $(seq 120); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
+          curl -sf http://127.0.0.1:8080/lora-adapters || { tail -40 "$RUNNER_TEMP/s.log"; exit 1; }
+          python3 esame-generale/gara.py --esame "$ESAME" --uscita "$RUNNER_TEMP/${{ matrix.c }}.json" --categorie ${{ matrix.c }} \
+            --base-url http://127.0.0.1:8080 --base-extra '{"lora":[{"id":0,"scale":0}]}' --base-file "$RUNNER_TEMP/base.gguf" \
+            --migliorato-url http://127.0.0.1:8080 --migliorato-extra '{"lora":[{"id":0,"scale":1}]}' --migliorato-file "$ADATTATORE" --migliorato-esito "$ESITO"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "gara-${{ matrix.c }}", path: "${{ runner.temp }}/${{ matrix.c }}.json" }
+  unisci:
+    needs: categoria
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: "${{ runner.temp }}/p", merge-multiple: true }
+      - name: Unisci e salva nel ramo
+        run: |
+          mkdir -p risultati; U=risultati/${GITHUB_REF_NAME//\//-}.json
+          python3 laboratorio/esame-generale/unisci.py --esame "laboratorio/$ESAME" --uscita "$U" "$RUNNER_TEMP"/p/*.json
+          python3 laboratorio/esame-generale/gara.py --riassunto "$U" | tee "${U%.json}-riassunto.json"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add risultati; git commit -qm "Risultati della gara"; git push -q

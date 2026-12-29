@@ -1,0 +1,5133 @@
+{
+ "id": "p5-2026-12-27",
+ "quando": "2026-12-27",
+ "esame": {
+  "nome": "Esame P5: 90 domande nuove",
+  "impronta_sha256": "a431662b8ac71bb10452baf23ccab2b8eb383befd300c5157e8d701f3b71bb07"
+ },
+ "modelli": {
+  "base": {
+   "nome": "Qwen3.5 4B, base",
+   "impronta": "Hugging Face, revisione 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "esito": "in uso"
+  },
+  "migliorato": {
+   "nome": "Base + adattatore \"maestro\", passo 76",
+   "versione": "maestro-76",
+   "impronta": "effdef79dda7f1d84fd82b7fa5a94611ee33b15b5aa6793c398e74fc139c1fbe",
+   "esito": "non passa"
+  }
+ },
+ "impostazioni": {
+  "seme": null,
+  "temperatura": null,
+  "max_token": null,
+  "prove": 1
+ },
+ "righe": [
+  {
+   "caso": "Come funziona un telescopio riflettore?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona un telescopio riflettore per vedere le stelle lontane?\nRaccoglie la luce usando uno specchio concavo che concentra i raggi nel fuoco.\nLa luce riflessa dallo specchio segue un percorso lungo all'interno del tubo ottico.\nLo specchio primario è forato al centro per permettere l'osservazione diretta della sorgente.\nAlla fine del percorso della luce si trovano gli strumenti per osservare o fotografare l'oggetto.\nGrazie a questa tecnologia si possono costruire telescopi enormi con specchi di grandi dimensioni.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "meccanismo comprensibile ma percorso della luce confuso; RI \"si possono costruire telescopi enormi\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce, ma \"osservazione diretta\" è imprecisa e il finale sui telescopi enormi è RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un telescopio riflettore?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un telescopio riflettore?\nRaccoglie la luce grazie a uno specchio concavo.\nQuesto specchio concentra la luce nel fuoco.\nLa luce viene osservata o fotografata da questo punto focale.\nGrazie a questa tecnologia, stanno nascendo progetti per telescopi di grandi dimensioni.\nUn telescopio riflettore usa uno specchio per raccogliere e concentrare la luce.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "chiaro ma scarno; finale ripetuto; RI \"stanno nascendo progetti\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "chiaro e corretto, ma l'ultima frase ripete l'inizio; RI sui progetti futuri"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un contatore Geiger?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona un contatore Geiger per misurare le radiazioni?\nIl suo cuore è un tubo sottile pieno di gas a bassa pressione.\nUn filo metallico centrale trasporta gli elettroni liberati dalle radiazioni.\nLe radiazioni alfa non passano, quindi si usano finestre di mica sottili.\nQuando una radiazione colpisce il gas, crea coppie di ioni ed elettroni.\nCosì il contatore trasforma ogni passaggio di radiazione in un segnale elettrico.",
+   "punti": 6.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "buona spiegazione, ordine un po' confuso (alfa prima della ionizzazione)"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "buona spiegazione; \"le radiazioni alfa non passano\" non dice attraverso cosa"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un contatore Geiger?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un contatore Geiger?\nLe radiazioni alfa e beta attraversano una finestra di mica sottile per entrare nel tubo.\nIl tubo contiene un gas a bassa pressione.\nQuando una radiazione colpisce una molecola di gas, la ionizza creando una coppia ione-elettrone.\nQuesta reazione elettrica è ciò che il contatore usa per misurare le radiazioni ionizzanti.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto e lineare, finale vago su come si misura"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto e ordinato, ma \"reazione elettrica\" è vago e manca il filo"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una dinamo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una dinamo trasforma il movimento meccanico in corrente elettrica.\nUn campo magnetico fa ruotare una spira all'interno di sé.\nLa rotazione cambia la direzione del campo rispetto alla spira.\nQuesto cambiamento induce una corrente elettrica nella spira stessa.\nLa macchina mantiene il movimento continuo per generare corrente.\nLa corrente risultante è continua perché il movimento non si ferma.\nCosì la dinamo trasforma il lavoro meccanico in energia elettrica.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"Un campo magnetico fa ruotare una spira\"; anche \"continua perché il movimento non si ferma\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"Un campo magnetico fa ruotare una spira\" è capovolto; falso anche \"continua perché il movimento non si ferma\""
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una dinamo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una dinamo?\nÈ una macchina che trasforma lavoro meccanico in energia elettrica.\nPrima della dinamo, l'elettricità era costosa e usata solo per il telegrafo.\nNel 1831, Faraday e Henry notarono che lo spostamento in un campo magnetico induce corrente.\nLa prima dinamo fu costruita in Italia da Antonio Pacinotti nel 1860.\nIn Francia, Zénobe-Théophile Gramme perfezionò l'invenzione nel 1869.\nLa corrente risultante è continua perché la spira cambia direzione ogni mezzo giro.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"La corrente risultante è continua perché la spira cambia direzione ogni mezzo giro\"; quasi tutto storia"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"La corrente è continua perché la spira cambia direzione ogni mezzo giro\" è capovolto; il resto è storia, RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il pacemaker?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché serve un pacemaker?\nIl battito parte dal nodo senoatriale, nella sommità dell'atrio destro.\nL'impulso va agli atri, poi al nodo atrioventricolare che rallenta il segnale.\nIl pacemaker invia impulsi elettrici tramite fili conduttori chiamati elettrocateteri.\nUn filo conduttore trasmette l'impulso al muscolo cardiaco per farlo contrarre.\nQuesto meccanismo solitamente si attiva a una frequenza minore del nodo SA.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "\"Questo meccanismo solitamente si attiva a una frequenza minore del nodo SA\": riferito al dispositivo, è inventato"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"Questo meccanismo solitamente si attiva a una frequenza minore del nodo SA\": riguarda il tessuto cardiaco, non l'apparecchio"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il pacemaker?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona il pacemaker?\nIl cuore ha un sistema naturale di impulsi elettrici che parte dal nodo senoatriale.\nSe questo nodo non funziona o il battito è troppo lento, serve un aiuto esterno.\nIl pacemaker applica impulsi elettrici tramite fili conduttori chiamati elettrocateteri.\nQuesti fili trasmettono l'elettricità al muscolo cardiaco per far contrarre il cuore.\nCosì il dispositivo stimola elettricamente il cuore quando non batte con la frequenza giusta.",
+   "punti": 7.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro, completo e ordinato"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro, completo e ben concatenato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il treno a levitazione magnetica?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Immaginate un treno che vola senza mai toccare le rotaie.\nGrazie a magneti speciali e correnti elettriche che si respingono.\nIl treno si stacca completamente dal binario per effetto magnetico.\nSenza contatto con il suolo, l'attrito viene eliminato del tutto.\nIl treno corre così a velocità elevate con poco rumore.\nIn questo modo viaggia con un consumo di energia limitato.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"l'attrito viene eliminato del tutto\": resta quello dell'aria; NS \"Grazie a magneti speciali e correnti elettriche che si respingono\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"l'attrito viene eliminato del tutto\": resta quello dell'aria; \"Grazie a magneti speciali...\" è un moncone NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il treno a levitazione magnetica?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona il treno a levitazione magnetica?\nIl treno ha dei magneti speciali che si oppongono alla gravità.\nQuesti magneti creano una forza che tiene il treno sospeso nell'aria.\nLa mancanza di contatto con le rotaie riduce l'attrito.\nCon meno attrito, il treno può viaggiare a velocità molto elevate.\nIl treno si solleva e si muove senza toccare le rotaie grazie all'uso di magneti speciali.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "comprensibile ma generico; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce, ma generico (\"magneti speciali\") e finale ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un hovercraft a muoversi sull'acqua?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un hovercraft si muove sull'acqua perché crea un cuscino d'aria che lo solleva.\nIl veicolo è sostentato da un cuscino d'aria.\nUna volta sollevato, il veicolo viene mosso da una o più eliche poste sotto la scocca.\nCosì il veicolo si sposta come se fosse su terreni compatti invece che sull'acqua.\nIn questo modo l'hovercraft rimane fermo sul posto anche in piena corrente.\nLa risposta è che si muove creando aria sotto di sé e spingendosi con le eliche.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "\"eliche poste sotto la scocca\"; \"In questo modo rimane fermo sul posto\" fuori tema; ripetitivo"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "\"eliche poste sotto la scocca\" è inventato; \"rimane fermo in piena corrente\" fuori posto; ripetitivo"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un hovercraft a muoversi sull'acqua?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa un hovercraft a muoversi sull'acqua?\nÈ un veicolo sostentato da un cuscino d'aria e mosso da eliche.\nLe eliche spingono questo veicolo in avanti.\nIl cuscino d'aria solleva il veicolo dall'acqua.\nUn hovercraft si muove grazie a un cuscino d'aria e a delle eliche.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "corretto ma povero; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ed essenziale, ma l'ultima frase ripete la seconda; RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un tubo al neon?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona un tubo al neon?\nLa lampada contiene gas neon a bassa pressione dentro un bulbo di vetro.\nApplicando corrente alternata, gli elettrodi invertano spesso la direzione.\nSono impiegate più per funzioni di segnalazione che di illuminazione.",
+   "punti": 2.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"gli elettrodi invertano spesso la direzione\": si inverte la corrente; IN \"invertano\" (forma sbagliata); RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"gli elettrodi invertano\" è sgrammaticato e confuso; non dice che si produce luce; ultima frase senza soggetto NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un tubo al neon?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un tubo al neon?\nÈ un bulbo di vetro con gas neon a bassa pressione.\nApplicando corrente alternata agli elettrodi, entrambi sembrano emettere luce.\nIl gas emette una luce arancione di debole intensità.\nCosì la lampada al neon emette luce.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "non dice perché il gas si illumina; RI \"Così la lampada al neon emette luce\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "non spiega perché il gas si illumina; finale vuoto RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una centrale idroelettrica?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una centrale idroelettrica trasforma l'energia dell'acqua in movimento in energia elettrica.\nL'acqua in movimento possiede energia cinetica che viene convertita in energia elettrica.\nQuesta conversione avviene quando l'acqua, spinta da una differenza di quota chiamata salto, colpisce le turbine.\nLe turbine girano a causa dell'acqua che scende dal monte.\nIl bacino di monte viene riempito per essere riutilizzato quando serve energia.\nI bacini si intasano col tempo e devono essere dragati periodicamente.\nCosì l'acqua in movimento diventa energia elettrica senza produrre gas serra.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "spiega bene salto e turbine, ma ripetuto; RI \"I bacini si intasano\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "spiega, ma ripete la conversione tre volte; bacini intasati RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una centrale idroelettrica?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una centrale idroelettrica?\nL'acqua si muove grazie alla differenza di quota tra monte e valle.\nQuesta acqua spinge le turbine che girano velocemente.\nL'acqua in movimento produce energia elettrica.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "essenziale, manca il generatore; finale brusco"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "semplice e chiaro, ma manca il generatore"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un microscopio elettronico?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona davvero il microscopio elettronico?\nA differenza del normale, usa elettroni invece della luce.\nGli elettroni hanno lunghezze d'onda molto più piccole.\nQueste tecniche consentono prestazioni ancora migliori di quelle dei modelli tradizionali.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "si ferma alla lunghezza d'onda; NS \"Queste tecniche consentono prestazioni ancora migliori\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"Queste tecniche\" non si riferisce a niente NS; manca il legame con la risoluzione"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un microscopio elettronico?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona il microscopio elettronico?\nUsa un fascio di elettroni invece della luce.\nGli elettroni hanno una lunghezza d'onda molto più corta.\nQuesta lunghezza d'onda più corta permette una risoluzione migliore.\nCon una risoluzione migliore si vedono dettagli più piccoli.\nL'ingrandimento maggiore è possibile grazie a questa maggiore risoluzione.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "catena logica chiara, finale un po' ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "buon filo logico, un po' ripetitivo alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona lo scanner della risonanza magnetica?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona lo scanner della risonanza magnetica?\nLa tecnica si basa sul principio fisico della risonanza magnetica nucleare.\nVengono applicati gradienti di campo magnetico in tre dimensioni.\nLa risonanza differenzia la corticale e la midollare del rene.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "non spiega nulla; NS \"La risonanza differenzia la corticale e la midollare del rene\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "appunti slegati; il rene non c'entra, RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona lo scanner della risonanza magnetica?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona lo scanner della risonanza magnetica?\nLa tecnica si basa sul principio fisico della risonanza magnetica nucleare.\nSi applicano gradienti di campo magnetico in tre dimensioni per creare l'immagine.\nIl computer elabora i dati per differenziare i tessuti con tempi di rilassamento diversi.\nLe apparecchiature ad alto campo magnetico e i sensori sincronizzano l'acquisizione per ridurre gli errori.\nLa risonanza magnetica crea immagini dettagliate usando campi magnetici e onde radio per analizzare i tessuti interni del corpo.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "idea generale presente ma linguaggio tecnico e pesante"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "dà un'idea generale, ma linguaggio tecnico e frase sui sensori poco chiara"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una centrale nucleare?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona una centrale nucleare?\nUn reattore spezza il combustibile liberando una grande quantità di calore.\nQuesto calore scalda un liquido che trasporta il calore verso un sistema.\nIl liquido caldo fa girare una turbina che genera l'elettricità.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "semplice e completo; \"verso un sistema\" vago"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "catena chiara; \"verso un sistema\" è vago e calore ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una centrale nucleare?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una centrale nucleare?\nUno o più reattori nucleari scaldano un fluido termovettore.\nIl fluido caldo in uscita viene inviato a un sistema termodinamico.\nQuesto sistema produce energia elettrica.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "corretto ma non dice da dove viene il calore né come nasce l'elettricità; NS \"sistema termodinamico\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "corretto ma troppo vago: \"sistema termodinamico\" non spiega nulla"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il freno a disco?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Che cos'è il freno a disco?\nÈ un dispositivo meccanico che rallenta o ferma la rotazione di una ruota.\nLa pinza del freno è solidale al telaio e ospita le pastiglie frenanti.\nDurante la frenata, il meccanismo preme le pastiglie contro il disco.\nDi conseguenza la ruota riceve una coppia che contrasta la sua rotazione.\nLa pressione di spinta è generata da un dispositivo idraulico o meccanico.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "corretto ma linguaggio da manuale (\"solidale al telaio\", \"coppia\")"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "completo e corretto, ma tono da manuale e la pressione arriva alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona il freno a disco?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona il freno a disco?\nLa pinza ospita le pastiglie frenanti.\nUn dispositivo idraulico o meccanico genera la pressione.\nQuesta pressione spinge le pastiglie contro il disco.\nL'attrito crea una forza che contrasta la rotazione.\nIl freno rallenta la ruota creando attrito.",
+   "punti": 7.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e ordinato, finale un po' ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro e ordinato; ultima frase un po' ripetuta"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un barometro?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona davvero il barometro?\nÈ uno strumento che misura la pressione dell'aria che ci circonda.\nLa sua misura di riferimento è il vuoto assoluto.\nAl centro c'è un elemento sensibile come un tubo flessibile o un cilindro vuoto.\nL'aria esterna comprime o spinge questo elemento, facendolo deformare.\nIn pratica, il barometro funziona perché l'aria spinge su un elemento vuoto.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "si capisce il principio; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "spiega bene e in parlato; finale un po' ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un barometro?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si misura la pressione atmosferica?\nIl barometro è uno strumento di misura della pressione atmosferica.\nÈ un manometro differenziale che usa il vuoto come riferimento.\nLa pressione alla base controbilancia la pressione esterna.\nQuando le pressioni si eguagliano, la discesa si interrompe.\nL'elemento sensibile si muove per effetto della pressione atmosferica agente su di esso.\nLa pressione atmosferica è ciò che il barometro misura.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "NS \"La pressione alla base controbilancia la pressione esterna\", \"la discesa si interrompe\"; RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"la discesa si interrompe\" senza dire di cosa NS; finale tautologico RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un aliscafo a sollevarsi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un aliscafo si solleva perché la sua velocità crea una forza che spinge l'acqua verso l'alto.\nPrima deve raggiungere una velocità sufficiente grazie al motore o alla vela.\nQuesta velocità fa sì che l'acqua si muova più velocemente sotto le ali che sopra di esse.\nCosì l'aliscafo si solleva completamente dall'acqua.",
+   "punti": 2.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"l'acqua si muova più velocemente sotto le ali che sopra\": capovolto; anche \"spinge l'acqua verso l'alto\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"l'acqua si muove più velocemente sotto le ali che sopra\" è capovolto; falsa anche la forza che spinge l'acqua in alto"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un aliscafo a sollevarsi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa un aliscafo a sollevarsi?\nIl motore spinge la barca ad una velocità sufficiente.\nL'acqua sotto le ali è più compressa, mentre sopra è meno densa.\nQuesta differenza di pressione crea una forza verso l'alto.\nLa forza verso l'alto supera il peso dello scafo.\nLo scafo si solleva completamente dall'acqua.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"sopra è meno densa\": cambia la pressione, non la densità dell'acqua; resto chiaro"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"sopra è meno densa\": cala la pressione, non la densità; per il resto ben costruito"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una bilancia a due piatti?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una bilancia a due piatti funziona confrontando l'oggetto con dei pesi fino a farla fermare perfettamente in equilibrio.\nLa sua struttura base è un braccio che gira su un punto centrale chiamato fulcro.\nSi mette il peso incognito in un piatto e i pesi nell'altro.\nSi continua ad aggiungere pesi di riferimento finché il braccio non si ferma quasi esattamente al centro.\nSe serve maggiore precisione, si usa un cursore per aggiustare la massa di riferimento.\nQuando i pesi e il cursore sono regolati, il braccio è in equilibrio.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e parlato, finale un po' ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e completo; finale superfluo RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una bilancia a due piatti?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una bilancia a due piatti?\nÈ uno strumento che confronta due pesi per trovare l'equilibrio.\nIl braccio ha un fulcro al centro.\nSi pone l'oggetto incognito in un piatto e i pesi nell'altro.\nSi aggiungono pesi standard al piatto di riferimento finché il braccio si avvicina all'equilibrio.\nIl cursore permette una correzione più precisa della massa di riferimento.\nSi aggiungono pesi standard al piatto di riferimento.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "si capisce ma frase sui pesi standard ripetuta in chiusura"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "si capisce, ma l'ultima frase è una ripetizione monca RI e il cursore non è spiegato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la catapulta?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La catapulta è una macchina che usa un braccio e un materiale elastico per lanciare oggetti pesanti.\nIl braccio di legno viene fissato in mezzo a un fascio elastico come una corda o una pelle.\nIl braccio, tornando alla posizione iniziale, colpisce il proiettile e lo scaglia verso l'alto.\nIl proiettile esce dalla parte curva del braccio e vola in una traiettoria parabolica.\nCosì si scaglia il proiettile con un tiro curvo potente.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"colpisce il proiettile\": il braccio lo porta nella cucchiara, non lo colpisce; resto comprensibile"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce, ma \"colpisce il proiettile\" è impreciso e il finale ripete"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la catapulta?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona la catapulta?\nLa macchina ha un braccio di legno fissato a un fascio elastico.\nIl fascio elastico tiene fermo il braccio di legno.\nLa catapulta è l'immagine tipica dell'onagro antico.",
+   "punti": 1.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 1.5,
+     "nota": "\"Il fascio elastico tiene fermo il braccio\": lo fa scattare; \"La catapulta è l'immagine tipica dell'onagro\" capovolto; non dice come lancia"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 1.5,
+     "nota": "\"La catapulta è l'immagine tipica dell'onagro\" è capovolto e NS; non racconta il lancio"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una pala eolica?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una pala eolica trasforma l'energia del vento in elettricità.\nIl vento esercita una forza fisica che spinge le pale.\nIl generatore elettrico trasforma il movimento meccanico in energia elettrica.\nIl generatore eolico trasforma l'energia del vento in elettricità.\nUna macchina elettro-meccanica trasforma l'energia del vento.",
+   "punti": 4.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "la stessa frase detta tre volte; RI \"Una macchina elettro-meccanica trasforma l'energia del vento\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "dice la stessa cosa tre o quattro volte RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una pala eolica?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una pala eolica?\nIl vento spinge le pale che girano.\nIl generatore trasforma la rotazione in elettricità.\nLe pale sono progettate per resistere alle forze del vento.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "breve e chiaro; RI \"progettate per resistere\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "breve e chiaro; ultima frase RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un sestante?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona davvero un sestante per misurare l'angolo di un oggetto celeste?\nMisura l'elevazione dell'oggetto sopra l'orizzonte allineando i due punti.\nLa doppia riflessione devia il raggio in modo preciso e stabile.\nL'allineamento visivo è molto più preciso rispetto agli strumenti precedenti.\nInfine, l'osservatore ottiene così la misura esatta dell'elevazione celeste.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "non spiega specchi e lettura; NS \"devia il raggio in modo preciso e stabile\"; RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "parla di precisione ma non di come si legge l'angolo; \"devia in modo preciso e stabile\" vago NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un sestante?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si misura l'angolo di un oggetto celeste sopra l'orizzonte?\nIl sestante sfrutta il principio della doppia riflessione per deviare la luce.\nI due specchi allineati sottraggono il moto della nave.\nL'angolo di deviazione è il doppio dell'angolo formato dai due specchi.\nLa scala è graduata in modo da leggere direttamente questo doppio angolo.\nLa doppia riflessione misura l'angolo dell'oggetto celeste.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "dettagli giusti ma non si capisce come si allinea l'astro all'orizzonte; NS \"sottraggono il moto della nave\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "corretto ma tecnico; manca l'allineamento con l'orizzonte; finale RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un orologio atomico?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Che cos'è un orologio atomico?\nMisura il tempo contando quanto tempo impiega un atomo per assorbire una specifica onda radio.\nLa base del tempo è la frequenza di risonanza di un atomo.\nQuesta frequenza viene creata da onde radio che riempiono una cavità con onde stazionarie.\nQuando la frequenza delle onde radio coincide con quella atomica, gli elettroni assorbono l'energia e salgono a un livello superiore.\nUn sistema rileva questa variazione e corregge la frequenza per mantenere l'intensità luminosa al massimo.\nIl risultato è un segnale orario stabile e affidabile.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "\"contando quanto tempo impiega un atomo per assorbire una specifica onda radio\"; anche \"Questa frequenza viene creata da onde radio\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"contando quanto tempo impiega un atomo per assorbire una onda radio\" è falso; falsa anche la frequenza creata dalle onde"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un orologio atomico?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si misura il tempo con gli atomi?\nLa base è la frequenza di risonanza di un atomo.\nLe onde radio riempiono una cavità con onde stazionarie.\nGli elettroni assorbono queste onde e saltano a un livello superiore.\nUna fotocellula rileva la variazione e un circuito corregge la frequenza.\nIl sistema mantiene così una scala del tempo stabile e continua.\nL'orologio atomico a singolo ione ha una bassa stabilità.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "appunti tecnici slegati; RI \"a singolo ione ha una bassa stabilità\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "il meccanismo c'è, ma telegrafico; l'ultima frase è fuori posto RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un trasformatore elettrico?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un trasformatore è una macchina che usa la corrente alternata per cambiare la tensione.\nLa corrente alternata applicata all'avvolgimento primario crea un campo magnetico che varia nel tempo.\nQuesto campo magnetico variabile si propaga nel nucleo e attraversa anche l'avvolgimento secondario.\nL'avvolgimento secondario, attraversato dal campo magnetico variabile, genera una nuova corrente elettrica.\nQuesta nuova corrente alimenta il carico collegato all'uscita, modificando così il valore della tensione.\nIn questo modo il trasformatore trasferisce l'energia dal circuito di ingresso a quello di uscita.\nCosì la macchina cambia la tensione mantenendo costante la potenza elettrica.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "catena completa ma lunga; non dice cosa determina la tensione"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "\"alimenta il carico, modificando così il valore della tensione\": causa sbagliata; il resto spiega bene"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un trasformatore elettrico?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un trasformatore elettrico?\nÈ una macchina statica che usa l'induzione elettromagnetica.\nModifica la tensione tra ingresso e uscita, mantenendo la potenza.\nApplica una tensione alternata all'avvolgimento primario.\nQuesto crea un campo magnetico variabile nel nucleo.\nL'energia elettrica viene così trasferita dal circuito di ingresso a quello di uscita.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto e compatto; \"Applica una tensione\" ha soggetto sbagliato"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto e conciso; \"Applica una tensione\" ha il soggetto sbagliato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un igrometro?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un igrometro misura l'umidità dell'aria confrontando quanto vapore acqueo c'è ora con quanto può contenere l'aria a quella temperatura.\nL'igrometro confronta l'umidità assoluta attuale con la massima possibile a quella temperatura.\nEntrambi i valori si esprimono come rapporto di pesi e sono quindi adimensionali.\nL'umidità relativa viene infine espressa in percentuale dividendo l'umidità assoluta per la saturazione.\nPer registrare questo dato nel tempo, si usa un igrografo che amplifica la variazione con leve meccaniche o impulsi elettrici.\nIl cuore dello strumento è un lungo capello sgrassato che, fissato in alto e tarato, permette una misura stabile e precisa.\nCosì lo strumento calcola esattamente quanto vapore può contenere l'aria rispetto a quello presente.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "definisce l'umidità, non come il capello la misura; finale confuso e ripetuto; RI \"adimensionali\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "pesante e ripetitivo; non dice cosa fa il capello; finale confuso NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un igrometro?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un igrometro?\nÈ uno strumento che misura l'umidità relativa dell'aria.\nQuesto rapporto confronta la quantità di vapore acqueo presente con quella massima possibile.\nL'igrometro a bulbo umido sfrutta l'abbassamento di temperatura causato dall'evaporazione naturale dell'acqua.\nLe due temperature consentono di misurare l'umidità ambientale relativa tramite un grafico.\nCosì si ottiene un valore preciso dell'umidità presente nell'aria.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "NS \"Le due temperature\" mai presentate; RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "\"Le due temperature\" mai presentate NS; si intuisce il principio"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona l'ABS dell'auto?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona davvero l'ABS per evitare il blocco delle ruote?\nIl sistema è un'unità elettronica che impedisce il blocco delle ruote durante le frenate.\nAttiva vibrazioni nel comando del freno variando la pressione del fluido frenante.\nLe ruote rimangono in movimento così il veicolo rimane guidabile e sterzabile.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si intuisce la variazione di pressione, ma \"Attiva vibrazioni\" è goffo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "lega pressione, ruote e sterzo; ma \"attiva vibrazioni\" sembra lo scopo"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona l'ABS dell'auto?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona l'ABS dell'auto?\nÈ un sistema elettronico che evita il bloccaggio delle ruote durante la frenata.\nLe vibrazioni al comando del freno indicano che la pressione del fluido varia.\nDi conseguenza, il veicolo rimane guidabile anche in caso di frenata brusca.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "dice a cosa serve ma non come evita il blocco; vibrazioni slegate"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "dice cosa fa, non come; la frase sulle vibrazioni resta appesa"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una meridiana?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una meridiana misura il tempo rilevando la posizione del Sole nel cielo.\nSegnala il momento esatto in cui il Sole transita al centro del cielo.\nIn quel punto, l'ombra dello stilo si allinea perfettamente con la linea delle 12.\nPer confrontarla con un orologio da polso, basta aggiungere una piccola correzione.\nQuesta correzione è nota come equazione del tempo.\nCosì la meridiana ci dice l'ora esatta del giorno.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "abbastanza chiaro sull'ombra, ma solo per mezzogiorno"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "scorrevole e chiaro; \"l'ora esatta\" è un po' ottimistico"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una meridiana?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si misura il tempo con il Sole?\nLa meridiana rileva la posizione del Sole per indicarlo.\nQuesto strumento segnala il passaggio del Sole a mezzogiorno.\nQuesto orario differisce dall'orario dell'orologio da polso.\nLa differenza si risolve con la correzione dell'equazione del tempo.\nQuando il Sole è al centro, l'ombra segna le 12.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "l'ombra arriva solo alla fine; NS \"La differenza si risolve\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "informazioni giuste ma slegate; l'ombra arriva solo alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una pompa idraulica?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una pompa è una macchina che usa organi meccanici in movimento per spostare liquidi.\nOpera in un ambiente chiuso che collega un condotto di aspirazione a uno di mandata.\nNelle pompe dinamiche il flusso è continuo, mentre nelle volumetriche è discontinuo.\nSi intende normalmente per pompa il dispositivo usato per spostare liquidi.\nCon questa pompa usata come premente si potevano ottenere fino a 20 atmosfere.\nIl dislivello massimo teorico da cui è possibile pompare acqua è pari a 10,332 metri.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "elenco di dati; NS \"Con questa pompa usata come premente... 20 atmosfere\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "frasi copiate e slegate; \"Con questa pompa usata come premente\" NS; RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una pompa idraulica?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una pompa idraulica?\nÈ una macchina che usa organi meccanici in movimento per spostare liquidi.\nOpera in un circuito chiuso tra aspirazione e mandata.\nIl movimento meccanico crea la dinamicità necessaria per spostare il fluido.\nQuesto spostamento avviene tramite la dinamicità indotta nel fluido stesso.",
+   "punti": 3.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "non spiega aspirazione e spinta; NS \"tramite la dinamicità indotta nel fluido stesso\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "\"dinamicità indotta\" ripetuta e incomprensibile NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un anemometro?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona un anemometro per misurare il vento?\nIl vento spinge direttamente contro le parti mobili dell'apparato.\nQuesta spinta fa inclinare o muovere le lame o le frecce.\nIl movimento delle lame o delle frecce viene registrato.\nIl movimento registrato viene convertito in una lettura numerica.\nCosì lo strumento misura la velocità del vento.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "passaggi logici ma ripetitivi e generici (\"lame o frecce\")"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "percorso completo fino alla lettura; \"lame o frecce\" è goffo e ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un anemometro?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un anemometro?\nIl vento spinge le parti meccaniche dello strumento.\nQueste parti si muovono perché il vento esercita una forza su di esse.\nLe sue parti si muovono con il vento.",
+   "punti": 2.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "stessa cosa detta tre volte, non dice come misura; RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "ripete tre volte che il vento muove le parti; non arriva alla misura; RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un laser?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funziona un laser?\nÈ un dispositivo che crea un fascio di luce speciale e coerente.\nLa luce ordinata nasce dall'emissione stimolata di onde identiche.\nPer amplificare questo fenomeno, il sistema deve invertire la popolazione.\nLa luce esce da un solo lato attraverso una superficie speciale.\nLuce e specchi concentrano il raggio per dare la forma desiderata.\nIl risultato finale è un fascio potente, ordinato e pronto all'uso.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "\"Luce e specchi concentrano il raggio\": sono lenti e specchi; NS \"il sistema deve invertire la popolazione\"; RI finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "\"Luce e specchi concentrano il raggio\": sono lenti e specchi; \"invertire la popolazione\" non spiegato NS; finale RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un laser?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona un laser?\nIl laser amplifica la luce tramite emissione stimolata.\nQuesto fenomeno si basa sulla capacità dell'onda elettromagnetica di emettere radiazione in modo stimolato.\nPer ottenere questa emissione stimolata, il sistema deve essere lontano dall'equilibrio.\nSi crea quindi un'inversione di popolazione per prevalere l'emissione stimolata.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"capacità dell'onda elettromagnetica di emettere radiazione in modo stimolato\": non è l'onda a emettere; \"per prevalere\" sgrammaticato"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"capacità dell'onda elettromagnetica di emettere radiazione\" è sbagliato; \"per prevalere l'emissione\" sgrammaticato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la vite di Archimede?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La vite di Archimede ruota e intrappola il materiale.\nCon ogni giro avanza di una distanza pari al passo.\nQuesto movimento continuo sposta il materiale verso l'alto.\nArrivato in cima, il materiale viene scaricato in un serbatoio.\nPer raggiungere altezze maggiori si usano più viti in serie.\nQueste lavorano in serie sollevando il liquido su livelli successivi.\nIl contatto tra vite e tubo non deve necessariamente essere a tenuta stagna.\nQuesto permette a queste turbine di operare senza bisogno di essere intubate.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "buon inizio, poi ripete \"in serie\"; NS \"Questo permette a queste turbine di operare senza bisogno di essere intubate\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "inizio buono, poi \"queste turbine\" spuntano dal nulla NS; coda RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la vite di Archimede?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona la vite di Archimede?\nLa vite ruota per raccogliere il materiale.\nIl materiale si sposta verso l'alto grazie al passo della vite.\nPiù giri si fanno, più l'acqua sale fino alla cima.\nL'acqua raggiunge la cima e viene scaricata in un serbatoio.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro, breve e completo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "semplice e chiaro; \"grazie al passo della vite\" non spiegato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la dialisi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La dialisi è una terapia che sostituisce i reni malati pulendo il sangue.\nIl paziente viene connesso a un'apparecchiatura e gli viene iniettata una sostanza per evitare che il sangue coaguli.\nQuesto filtro permette di togliere le sostanze tossiche e di reintegrare ciò che manca per riequilibrare l'acido.\nIl tutto avviene grazie a delle pompe che muovono il sangue e una soluzione speciale a velocità precise.\nLa dialisi è una terapia che sostituisce i reni malati pulendo il sangue.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "si capisce, ma \"Questo filtro\" mai presentato, \"riequilibrare l'acido\" goffo; finale identico all'inizio"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "si capisce, ma \"Questo filtro\" mai presentato, \"riequilibrare l'acido\" goffo, prima frase ripetuta in fondo RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona la dialisi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona la dialisi?\nIl filtro dializzatore è il cuore del trattamento.\nIl sangue viene connesso all'apparecchio e iniettata eparina per evitare la coagulazione.\nNessuna informazione specifica sullo scambio di elettroliti o sui gradienti di concentrazione.",
+   "punti": 1.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 1.0,
+     "nota": "non spiega; NS \"Nessuna informazione specifica sullo scambio di elettroliti\": nota di lavoro finita nel testo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 1.0,
+     "nota": "\"Nessuna informazione specifica sullo scambio...\" è un appunto di lavorazione NS; \"e iniettata eparina\" sgrammaticato"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una bomboletta spray?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La bomboletta è un contenitore pieno di liquido e di gas liquefatto sotto pressione.\nQuando si preme il pulsante, una molla apre la valvola che permette il gas di uscire.\nUn gas liquefatto serve a diffondere il contenuto.\nQuesto gas trasforma il liquido sotto forma di aerosol.\nIl materiale rimane sterile quando viene erogato.",
+   "punti": 3.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"una molla apre la valvola\": la molla la chiude; RI \"Il materiale rimane sterile\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "\"una molla apre la valvola\": la molla la chiude; \"permette il gas di uscire\" sgrammaticato; sterile RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una bomboletta spray?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona una bomboletta spray?\nÈ un contenitore con liquido e gas liquefatto sotto pressione.\nQuesto gas funge da propellente per espellere il contenuto.\nLa bomboletta spruzza il liquido grazie a un gas compresso all'interno.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ma manca la valvola; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ma manca la valvola; ultima frase ripetuta"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un aliante a volare senza motore?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un aliante è un aeromobile più pesante dell'aria che non ha motore.\nSi sostiene in volo grazie alla reazione dinamica dell'aria contro le sue ali.\nQuesta reazione permette all'aliante di rimanere sospeso senza bisogno di propulsione.\nSfruttando queste correnti, l'aliante vola liberamente senza alcun motore.\nCosì l'aria che si muove contro le ali crea la forza che lo tiene in aria.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce il sostegno delle ali; NS \"Sfruttando queste correnti\" mai presentate; ripetitivo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce la portanza, ma \"queste correnti\" mai nominate NS; ripetitivo"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa un aliante a volare senza motore?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa un aliante a volare senza motore?\nÈ un aeromobile più pesante dell'aria che non ha bisogno di un motore.\nSi sostiene in volo grazie alla reazione dinamica dell'aria contro le sue ali.\nLe ali creano una spinta verso l'alto.\nL'aliante vola perché è più pesante dell'aria ma si sostiene con l'aria.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"L'aliante vola perché è più pesante dell'aria\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"vola perché è più pesante dell'aria\" è un nesso capovolto; finale NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il cuore batte da solo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il cuore batte da solo senza bisogno di comandi esterni?\nLe sue cellule hanno la capacità speciale di depolarizzarsi da sole.\nL'ingresso di ioni specifici scatena la reazione che fa muovere.\nIl nodo seno-atriale regola autonomamente il battito cardiaco.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "NS \"la reazione che fa muovere\": non si dice cosa; depolarizzarsi non spiegato"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "NS \"scatena la reazione che fa muovere\" monca; \"depolarizzarsi\" non spiegato"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il cuore batte da solo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il cuore batte da solo?\nLe sue cellule si attivano da sole, aprendo canali che spostano la carica elettrica.\nQuesto segnale elettrico si propaga e termina con l'apertura di altri canali specifici.\nL'ingresso di calcio nella cellula provoca la contrazione del muscolo.\nIl nodo seno-atriale regola questo ciclo autonomamente.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e ordinato, un po' tecnico"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "spiega il ciclo e il nodo, un po' tecnico"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il baco a produrre la seta?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il baco mangia foglie di gelso giorno e notte senza fermarsi.\nCosì cresce molto velocemente fino a diventare grande.\nIl bozzolo è prodotto dai bachi da seta.\nLa seta viene prodotta in due ghiandole parallele.\nIl bozzolo può avere cinque colori diversi.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "ordine confuso, RI \"Il bozzolo può avere cinque colori diversi\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "RI cinque colori del bozzolo; frasi slegate, ghiandole senza spiegazione"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il baco a produrre la seta?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il baco a produrre la seta?\nIl baco mangia foglie di gelso giorno e notte senza interruzione.\nQuesta alimentazione continua fa crescere il baco rapidamente.\nIl baco produce la seta in due ghiandole parallele all'interno del suo corpo.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "giusto ma la seta arriva solo all'ultima frase, come esca non è detto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "le ghiandole arrivano solo alla fine, manca il filo e il bozzolo"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno le termiti a digerire il legno?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le termiti hanno mandibole robuste per frantumare il legno.\nL'alimento viene poi distribuito tra tutti gli individui della colonia.\nDurante la trofallassi si passano anche i protozoi e i batteri simbionti.\nIn questo modo, la distruzione del legno assicura la fertilità del suolo.\nIl legno viene distrutto e i nutrienti si liberano nel terreno fertile.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "finisce sul suolo e non dice chi digerisce il legno; RI ultime due frasi, ripetute"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI finisce sulla fertilità del suolo, ripetuta; non dice chi digerisce il legno"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno le termiti a digerire il legno?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fanno le termiti a digerire il legno?\nCon le loro robuste mandibole esse frantumano la massa legnosa.\nL'alimento viene distribuito tra gli individui della colonia.\nCon la trofallassi le termiti si passano anche i protozoi e i batteri simbionti.\nSenza questi microrganismi le termiti non digerirebbero il legno.\nGrazie a questi microrganismi, le termiti possono digerire il legno.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "risposta giusta, ma le ultime due frasi dicono la stessa cosa"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "i microrganismi ci sono, ma le ultime due frasi dicono la stessa cosa"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un impianto cocleare?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un impianto cocleare è un orecchio artificiale usato quando gli apparecchi normali non bastano.\nLa coclea naturale non filtra i suoni, così il suono non arriva al nervo acustico.\nQuesto permette alla persona con sordità profonda di percepire nuovamente il suono.\nLa miniaturizzazione dell'elettronica ha permesso di ridurre le dimensioni dei componenti esterni.\nInfine, l'impianto cocleare trasforma i suoni in segnali elettrici per farli arrivare al nervo.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "falso: \"La coclea naturale non filtra i suoni\"; RI miniaturizzazione"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "RI \"La coclea naturale non filtra i suoni\": capovolto; miniaturizzazione inutile"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona un impianto cocleare?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funziona l'impianto cocleare?\nServe quando gli apparecchi acustici non ottengono il risultato sperato.\nÈ uno strumento che si sostituisce alla coclea naturale.\nInviando direttamente al nervo acustico linguaggio e rumori ambientali.\nAgisce come un filtro acustico e traduce il suono.\nIl fine è percepire le informazioni dalla voce umana.\nCosì si ripristina la percezione uditiva nelle persone con sordità profonda.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "NS \"Inviando direttamente al nervo acustico...\": frase monca; il resto è chiaro"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "NS \"Inviando direttamente al nervo acustico...\" frase sospesa; il resto è chiaro"
+    }
+   ]
+  },
+  {
+   "caso": "Perché starnutiamo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché starnutiamo quando qualcosa irrita le nostre mucose?\nSpesso è dovuto a un'infiammazione virale come nel raffreddore.\nIl corpo attiva un meccanismo per eliminare gli agenti patogeni.\nSi può starnutire per irritazione delle mucose nasali.\nLa muscolatura si contrae violentemente per espellere l'aria dai polmoni.\nL'aria esce dal naso con grande velocità creando lo starnuto.\nIl corpo reagisce con lo starnuto guardando il sole.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "elenco disordinato, finale goffo \"reagisce con lo starnuto guardando il sole\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "RI irritazione ripetuta, finale sul sole slegato"
+    }
+   ]
+  },
+  {
+   "caso": "Perché starnutiamo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché starnutiamo?\nQualcosa irrita le mucose nasali o entra nei polmoni.\nIl corpo attiva un meccanismo per eliminare gli agenti patogeni.\nLa muscolatura laringea e faringea si contrae in modo coordinato.\nViene emessa una violenta espulsione d'aria dai polmoni.\nStarnutiamo perché il nostro corpo reagisce per espellere sostanze irritanti o virus dalle vie respiratorie.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "impreciso: \"Qualcosa... entra nei polmoni\" è inventato; il resto spiega bene"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "completo, \"viene emessa una espulsione\" goffo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i serpenti cambiano pelle?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché i serpenti cambiano pelle?\nLa loro pelle attuale diventa troppo stretta per il corpo in espansione.\nLa pelle rimossa permette al serpente di continuare a crescere.\nQuindi i serpenti cambiano pelle per crescere.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "breve e chiaro, finale un po' ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "breve e chiaro, finale un po' ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i serpenti cambiano pelle?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i serpenti cambiano pelle?\nDeve crescere per diventare più grande.\nLa pelle vecchia diventa troppo stretta per il serpente.\nIl serpente cresce e la pelle vecchia non si allarga.\nIl serpente ha bisogno di una pelle nuova e più grande.\nLa pelle nuova si stacca e il serpente ha la vista chiara.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "falso: \"La pelle nuova si stacca\" (si stacca la vecchia); ripetitivo"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"La pelle nuova si stacca\": si stacca la vecchia; inoltre ripetitivo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le ossa diventano fragili con l'età?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Con l'avanzare dell'età, il corpo perde normalmente la massa ossea.\nCon l'età le ossa perdono densità e diventano più fragili.\nL'indebolimento delle ossa fa sì che si fratturino anche con piccoli urti.\nLe ossa diventano fragili perché, con l'età, la massa ossea si riduce.\nE questo indebolimento rende le ossa vulnerabili anche a lievi traumi.\nIn definitiva, la fragilità ossea è la conseguenza diretta della perdita di massa.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ma ripete la stessa idea sei volte"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "RI la stessa idea detta sei volte"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le ossa diventano fragili con l'età?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le ossa diventano fragili con l'età?\nCon l'avanzare dell'età, la massa ossea si deteriora naturalmente.\nQuesta riduzione della densità rende le ossa più deboli.\nLe ossa fragili si rompono anche con urti meno forti del solito.",
+   "punti": 7.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.0,
+     "nota": "chiaro, lineare, senza ripetizioni"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "lineare e chiaro"
+    }
+   ]
+  },
+  {
+   "caso": "Perché la lucertola perde la coda?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un predatore afferra la coda della lucertola.\nLe lucertole con la coda praticano l'autotomia.\nL'autotomia immediata si verifica quando l'arto si distacca subito.\nLa lucertola si auto-mutila per staccare quella parte del corpo.\nL'arto si stacca dopo aver subito l'eccitazione.\nLa lucertola riesce a scappare dal predatore.\nLa lucertola perde la coda per difendersi dai predatori.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "NS \"L'arto si stacca dopo aver subito l'eccitazione\"; appunti da manuale e ripetizioni"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "NS \"L'arto si stacca dopo aver subito l'eccitazione\"; appunti tecnici, ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché la lucertola perde la coda?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché la lucertola perde la coda?\nUn predatore afferra la coda della lucertola.\nLa lucertola si auto-mutila per staccare quella parte.\nLa lucertola vive perché si è salvata dai predatori.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "si capisce; ultima frase goffa"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "si capisce, finale goffo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le arterie si intasano?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le arterie si intasano perché la loro parete si ispessisce e si indurisce.\nIl restringimento riduce la capacità del vaso di aumentare il flusso quando serve.\nQuando il sovvertimento della struttura è estremo, si forma un aneurisma.\nLa parete indurita rende il flusso incapace di aumentare adeguatamente.\nQuando la parete arteriosa si rompe, si forma un aneurisma.",
+   "punti": 2.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "falso: \"Quando la parete arteriosa si rompe, si forma un aneurisma\"; ripetitivo"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"Quando la parete arteriosa si rompe, si forma un aneurisma\": falso; ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le arterie si intasano?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le arterie si intasano?\nNel 1904 Marchand ha suggerito il termine aterosclerosi.\nQuesto indica la presenza contemporanea dell'ateroma e dell'indurimento della parete arteriosa.\nL'aterosclerosi può essere asintomatica o causare ischemia.\nLe manifestazioni sono dovute all'ischemia nel letto vasale dipendente dall'arteria lesa.\nIl restringimento stabile rende il flusso ematico incapace di aumentare adeguatamente quando necessario.\nLe arterie si intasano perché la parete si ispessisce e indurisce.",
+   "punti": 3.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI Marchand 1904; copiato dal manuale, non dice cosa intasa"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "RI storia del termine; non dice che si accumula grasso"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno le formiche a trovare la strada?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le formiche cercano il cibo e scelgono i percorsi migliori.\nPiù formiche percorrono una strada, più diventa il percorso ideale.\nIn prima fila, le operaie rilasciano tracce di feromoni.\nQueste tracce olfattive guidano il resto del gruppo lungo la via.\nGrazie a queste tracce, le formiche trovano quasi sempre il ritorno.\nCosì, le formiche trovano la strada migliore grazie alle tracce olfattive.",
+   "punti": 7.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "spiega bene i feromoni, finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "feromoni e ritorno chiari, finale ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno le formiche a trovare la strada?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fanno le formiche a trovare la strada migliore?\nI percorsi più frequentati vengono seguiti da più formiche.\nQuesto metodo graduale fa sì che i gruppi trovino sempre la strada migliore.\nQueste tracce olfattive guidano le formiche verso il cibo e facilitano il ritorno alla colonia.\nI migliori percorsi sono seguiti da più formiche, il che favorisce gradualmente la scoperta della strada migliore.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "NS \"Queste tracce olfattive\" mai introdotte; strada migliore ripetuta tre volte"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "NS \"Queste tracce olfattive\" mai introdotte; percorsi migliori ripetuti"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il pesce palla si gonfia?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il pesce palla si gonfia quando si sente minacciato?\nLe sue spine sottili e nascoste emergono solo quando si gonfia a palla.\nLa maggior parte dei pesci palla è velenosa e molto pericolosa.\nIl pesce si gonfia per rendere difficile essere catturato o mangiato.\nIn questo modo diventa un bersaglio difficile e quasi impossibile da afferrare.\nQuindi il gonfiore serve proprio a difendersi efficacemente.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "risposta giusta ma difesa ripetuta tre volte"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "risponde, ma difesa ripetuta e veleno poco legato"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il pesce palla si gonfia?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il pesce palla si gonfia?\nLe sue spine sottili restano nascoste nella pelle.\nQuando si gonfia, queste spine si ergono verso l'esterno.\nLa reazione serve a proteggersi perché il pesce è velenoso.\nLa sua dieta include molluschi e crostacei che ha bisogno di schiacciare.\nCon i suoi 4 denti durissimi spezza i gusci.\nIl pesce palla si gonfia per nascondersi e difendersi dai predatori.",
+   "punti": 2.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "falso: \"si gonfia per nascondersi\" e \"proteggersi perché il pesce è velenoso\"; RI dieta e denti"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 2.5,
+     "nota": "RI \"si gonfia per nascondersi\"; dieta e denti fuori tema"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il pesce arciere a catturare gli insetti?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il pesce arciere cattura gli insetti?\nQuesti pesci sono molto voraci e si nutrono solo di cibo vivo.\nCacciano insetti che si posano inconsapevolmente su foglie o rami.\nPer colpirli, emettono un violento getto d'acqua dalla bocca.\nQuesta tecnica così violenta ha dato il nome greco toxotes.\nLa famiglia Toxotidae comprende un solo genere con sette specie.\nIl pesce arciere cattura gli insetti sparando acqua dalla bocca.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "RI un solo genere con sette specie; domanda iniziale sbagliata (perché invece di come)"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "RI sette specie e nome greco; domanda cambiata in perché"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il pesce arciere a catturare gli insetti?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il pesce arciere a catturare gli insetti?\nQuesti pesci sono molto voraci e si nutrono solo di cibo vivo o fresco.\nSi nutrono di insetti che si posano sulle foglie o sui rami vicino alla superficie dell'acqua.\nPer colpire questi insetti, il pesce emette un violento getto d'acqua dalla bocca.\nLa tecnica è simile a quella di un vero arciere.\nCosì cattura il preda con un getto d'acqua potente.",
+   "punti": 6.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "chiaro; errore \"il preda\", finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "chiaro, errore \"il preda\" e finale ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i denti si cariano?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché i denti si cariano?\nI batteri normali diventano dannosi quando le condizioni del cavo orale cambiano.\nLa dentina è attraversata da canali microscopici che facilitano l'accesso alla polpa.\nIn sintesi, i denti si cariano perché i batteri distruggono lo smalto e poi la dentina.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto ma mancano gli acidi, passaggio brusco alla dentina"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "mancano gli acidi, frase sulla dentina fuori ordine"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i denti si cariano?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i denti si cariano?\nI batteri nella bocca causano danni quando le condizioni cambiano.\nQuesti microrganismi producono acidi che reagiscono con il minerale del dente.\nL'acido dissolve lo smalto e penetra nei canali della dentina.\nLa carie si diffonde verso l'interno fino a raggiungere la polpa dentale.",
+   "punti": 8.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.0,
+     "nota": "catena causa-effetto completa e chiara"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.0,
+     "nota": "catena causa-effetto chiara e completa"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci viene la febbre?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "",
+   "punti": 0.0,
+   "possibili": 10,
+   "motivo": "nessun copione prodotto: vale zero",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 0.0,
+     "nota": "nessun copione"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 0.0,
+     "nota": "nessun copione"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci viene la febbre?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché ci viene la febbre?\nIl corpo reagisce a stimoli esterni o interni che indicano una malattia.\nLe reazioni chimiche della vita funzionano solo in un certo intervallo di temperatura.\nL'ipotalamo, il centro di regolazione della temperatura, viene \"istruito\" a mantenere una temperatura più alta.\nLa febbre è quindi uno stato temporaneo di alterazione del sistema di termoregolazione.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "spiega l'ipotalamo; frase sulle reazioni chimiche slegata, chiusura da definizione"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "ipotalamo chiaro, frase sulle reazioni chimiche slegata"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno i pesci a respirare sott'acqua?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "I pesci respirano sott'acqua grazie alle loro branchie specializzate.\nL'acqua entra direttamente dalla bocca del piccolo.\nVi viene poi fatta passare attraverso le branchie.\nIn questo passaggio il pesce prende l'ossigeno.\nCosì respira perfettamente l'ossigeno dell'acqua.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "NS \"bocca del piccolo\": quale piccolo?; \"Vi viene poi fatta passare\" goffo"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"bocca del piccolo\": parola sbagliata, quale piccolo?; \"Vi viene poi fatta passare\" goffo"
+    }
+   ]
+  },
+  {
+   "caso": "Come fanno i pesci a respirare sott'acqua?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fanno i pesci a respirare sott'acqua?\nI pesci respirano attraverso le branchie.\nL'acqua entra dalla bocca del pesce.\nL'acqua passa attraverso le branchie.\nNelle branchie avviene l'assunzione dell'ossigeno.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "giusto e semplice, un po' telegrafico"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "corretto e semplice, un po' scolastico"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il sangue è rosso?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il sangue è rosso?\nÈ un tessuto fluido con cellule sospese in un liquido.\nTra queste cellule dominano i globuli rossi.\nIl midollo rosso produce miliardi di cellule.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "non dice perché è rosso; RI midollo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "RI non dice mai da dove viene il rosso"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il sangue è rosso?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il sangue è rosso?\nIl sangue contiene un pigmento respiratorio che lega l'ossigeno.\nQuesto pigmento ha un gruppo eme che contiene ferro.\nSe il ferro si ossida, l'ossigeno non può essere usato.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "arriva al ferro ma non lo collega al colore; ultima frase fuori tema"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI arriva al ferro ma non lo lega al colore, finale fuori tema"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il presbite allontana il giornale?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il presbite allontana il giornale?\nCon l'età il cristallino dell'occhio si irrigidisce progressivamente.\nQuesto irrigidimento riduce il potere di accomodazione dell'occhio.\nDi conseguenza l'occhio non riesce più a mettere a fuoco da vicino.\nPer compensare questa difficoltà il presbite allontana il giornale per vedere meglio.\nAllontanare il giornale è l'unico modo per vedere meglio.",
+   "punti": 4.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "falso: \"Allontanare il giornale è l'unico modo per vedere meglio\" (ci sono gli occhiali)"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Allontanare il giornale è l'unico modo per vedere meglio\": falso, ci sono gli occhiali"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il presbite allontana il giornale?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il presbite allontana il giornale?\nIl cristallino dell'occhio perde elasticità.\nQuesto irrigidimento riduce la capacità di focalizzare gli oggetti vicini.\nL'occhio non riesce più a mettere a fuoco le brevi distanze.\nDi conseguenza, la persona allontana il giornale per vedere meglio.",
+   "punti": 8.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.5,
+     "nota": "chiaro, lineare e completo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.0,
+     "nota": "chiaro e consequenziale"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il cammello ha le gobbe?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il cammello vive nel deserto dove spesso manca il cibo.\nIn questi periodi di scarsità, il grasso nelle gobbe diventa una riserva energetica fondamentale.\nQuesto grasso permette all'animale di resistere senza bere per lunghi periodi.\nLe gobbe conferiscono a questi animali la loro proverbiale capacità di resistere senza bere.\nIl cammello ha le gobbe perché sono sacchi di grasso che gli servono per sopravvivere alla fame.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "spiega la riserva di grasso, ma resistere senza bere è ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "resistere senza bere ripetuto, confonde un po' sete e fame"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il cammello ha le gobbe?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il cammello ha le gobbe?\nLe gobbe conferiscono a questi animali la loro proverbiale capacità di resistere senza bere per lunghi periodi.\nIl grasso nelle gobbe serve come riserva di cibo.\nEssi fanno infatti aumentare la pressione osmotica delle cellule dell'animale, impedendo l'evaporazione dei liquidi organici.\nQuesto permette una sopravvivenza supplementare di 4-5 giorni del dromedario.\nLe gobbe si appiattiscono quando il grasso è poco.",
+   "punti": 3.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "NS \"Essi fanno infatti aumentare la pressione osmotica\": essi chi?; NS \"4-5 giorni del dromedario\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "NS \"Essi fanno infatti aumentare la pressione osmotica\" senza soggetto; salta al dromedario"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le punture di zanzara prudono?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché le punture di zanzara fanno prudere?\nLa femmina perfora la pelle usando gli stiletti boccali.\nQueste proteine irritano la pelle creando una reazione allergica.\nLa reazione allergica si manifesta come una forte irritazione.\nL'irritazione provoca il prurito che si avverte sulla pelle.\nLa saliva è quindi la causa diretta del prurito dopo la puntura.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "NS \"Queste proteine\" mai introdotte; la saliva arriva solo alla fine"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "NS \"Queste proteine\" mai nominate; la saliva arriva solo alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le punture di zanzara prudono?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le punture di zanzara prude?\nLa femmina introduce nella ferita tutti gli stiletti boccali.\nCon questi strumenti inietta saliva nell'ospite.\nQuesto stimola una reazione allergica cutanea.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "errore \"le punture prude\"; giusto ma si ferma prima del prurito"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "\"prude\" sgrammaticato; causa giusta ma chiude senza tornare al prurito"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una lente a contatto?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come funzionano le lenti a contatto per correggere la vista?\nSono piccole calotte trasparenti applicate direttamente sulla superficie oculare.\nCorreggono ametropie e presbiopie che gli occhiali non riescono a risolvere.\nMorbide in silicone idrogel, sono le più diffuse e economiche.\nSoprattutto se gli occhi hanno differenze elevate, offrono la correzione migliore.\nPermettono un uso quotidiano o saltuario con un campo visivo più ampio.\nPossono rimanere nell'occhio per trentadue ore senza doverle rimuovere.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "falso: \"Possono rimanere nell'occhio per trentadue ore\"; non dice come funzionano"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "RI \"per trentadue ore\": la fonte dice 30 giorni; non spiega come funziona"
+    }
+   ]
+  },
+  {
+   "caso": "Come funziona una lente a contatto?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come funzionano le lenti a contatto?\nSono piccole calotte trasparenti applicate sulla superficie oculare.\nCorreggono la maggior parte dei difetti di rifrazione o ametropie.\nLe più diffuse sono quelle in silicone idrogel, economiche e morbide.\nOffrono un maggiore campo visivo e un comfort elevato per l'uso quotidiano.\nOggi permettono performance elevate nel massimo comfort.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "scheda prodotto, non spiega come correggono; RI performance e comfort"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI elenco di pregi, comfort ripetuto; non spiega come corregge"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le vespe pungono?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le vespe vivono in gruppi con ruoli diversi per sopravvivere insieme.\nLe femmine di questo gruppo possiedono uno strumento specifico chiamato aculeo velenoso.\nQuesto aculeo è creato dall'evoluzione esclusivamente per proteggere la colonia.\nViene utilizzato solo come ultima risorsa quando la vespe si sente attaccata.\nLa puntura è quindi una reazione immediata per scacciare l'aggressore.\nLe vespe pungono solo per difendersi quando si sentono minacciate.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "spiega ma verboso, errore \"la vespe\", difesa ripetuta"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "discorso continuo ma \"la vespe\" e difesa ripetuta"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le vespe pungono?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le vespe pungono?\nLe vespe hanno un aculeo velenoso che usano esclusivamente per difendersi.\nQuesto aculeo è doloroso e può essere pericoloso per l'uomo.\nIn realtà, le vespe sono utili nella lotta biologica contro i parassiti.\nQuindi, pungono solo per proteggersi.",
+   "punti": 6.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "chiaro; RI lotta biologica"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "risponde, RI sulla lotta biologica"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il pavone a fare colpo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il pavone fa colpo?\nIl maschio ha una coda con piume blu elettrico e riflessi metallici.\nQuesta coda è così bella che lo fa sembrare un essere magico o divino.\nChi non dà valore all'esterno cerca la vita eterna nel vero valore.",
+   "punti": 1.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 1.5,
+     "nota": "falso: \"coda con piume blu elettrico\" (sono testa e collo); NS \"Chi non dà valore all'esterno...\""
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 1.5,
+     "nota": "NS \"coda con piume blu elettrico\": sono testa e collo; ultima frase senza senso"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il pavone a fare colpo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il pavone a fare colpo?\nIl maschio ha piume blu elettrico con riflessi metallici.\nLa sua coda è simile a un cielo stellato.\nRiscrivi tutte le frasi, corrette.",
+   "punti": 1.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 1.0,
+     "nota": "NS \"Riscrivi tutte le frasi, corrette\": istruzione finita nel testo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 1.0,
+     "nota": "NS \"Riscrivi tutte le frasi, corrette.\" istruzione finita nel testo"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa la balena a filtrare il cibo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le antiche balene avevano i denti invece dei fanoni.\nNel tempo si è evoluta una specie intermedia.\nQuesta specie ha iniziato a passare dai denti ai fanoni.\nI primi antenati vivevano in un ambiente ricco di zooplancton.\nI fanoni si sono sviluppati come un sistema per filtrare.\nLe balene ingeriscono grandi quantità di krill per nutrirsi.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "storia evolutiva, non dice come filtra; \"un sistema per filtrare\" resta monco"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI quasi tutta storia evolutiva, \"un sistema per filtrare\" senza dire come"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa la balena a filtrare il cibo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fanno le balene a mangiare?\nLe antiche balene avevano denti invece di fanoni.\nCon il tempo, si è evoluta una nuova forma di balena.\nQuesta nuova balena ha sviluppato i fanoni per mangiare il krill.\nL'insieme dei fanoni costituisce un sistema per filtrare i minuscoli organismi zooplanctonici.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "troppa evoluzione, il filtro appare solo alla fine e non è spiegato"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "RI evoluzione invece del meccanismo; fanoni nominati ma non spiegati"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le tartarughe marine tornano sulla spiaggia?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Le piccole tartarughe appena nate imparano a riconoscere il luogo di nascita.\nMemorizzano così le coordinate magnetiche e le caratteristiche ambientali del nido.\nQuesto processo di imprinting è fondamentale per orientarsi in futuro.\nMa tornano alla spiaggia seguendo la memoria acquisita durante l'infanzia.\nTornano sulla spiaggia perché imparano a riconoscere il luogo di nascita.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "imprinting chiaro, ma \"Ma tornano\" stona e il finale ripete"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "dice come la ritrovano, non perché tornano; \"Ma\" fuori posto, ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le tartarughe marine tornano sulla spiaggia?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le tartarughe marine tornano sulla spiaggia?\nLe piccole appena nate immagazzinano le coordinate geomagnetiche del nido.\nQueste caratteristiche ambientali consentono un imprinting della zona di origine.\nDi conseguenza, si dirigono verso la spiaggia.\nQuesto permette loro di tornare alla spiaggia di origine.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "falso: le piccole \"Di conseguenza, si dirigono verso la spiaggia\" (vanno verso il mare)"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"Di conseguenza, si dirigono verso la spiaggia\": le piccole vanno verso il mare; mancano le uova"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il capodoglio a scendere così in profondità?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il capodoglio scende così in profondità?\nIl suo corpo è pieno di una sostanza chiamata spermaceti.\nL'innalzamento della densità specifica genera una spinta verso il basso.\nCosì il capodoglio scende in profondità perché il suo corpo è pieno di spermaceti.",
+   "punti": 3.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "falso: \"il suo corpo è pieno di spermaceti\" (sta nella testa) e non basta a farlo scendere"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"il suo corpo è pieno di spermaceti\" come causa: sta nella testa e conta la densità che aumenta"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il capodoglio a scendere così in profondità?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il capodoglio a scendere così in profondità?\nIl capodoglio ha un corpo molto denso e pesante.\nQuesta densità specifica crea una spinta verso il basso.\nLa spinta verso il basso permette al capodoglio di scendere senza sforzo.\nLe forze idrodinamiche mantengono la balena in profondità.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "si capisce la spinta, ma non dice che la densità aumenta; ripetitivo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "meccanismo presente, ma non dice che la densità cambia; spinta ripetuta"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il falco pellegrino a raggiungere quella velocità?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il falco pellegrino è famoso per le sue incredibili velocità.\nIl suo corpo leggero, con peso tra 439 e 750 grammi, aiuta a accelerare.\nLe penne scure del capo ricordano un cappuccio nero dei pellegrini.\nQuesto uccello supera una velocità critica di 368 chilometri all'ora.\nDall'alto, come da un campanile, può arrivare a 324 chilometri all'ora.\nUsa una stoccata con gli artigli per colpire la preda.\nInfine, la preda cade e viene uccisa dal potente becco.",
+   "punti": 2.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "falso: \"Il suo corpo leggero... aiuta a accelerare\" inventato; RI cappuccio e stoccata"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "RI \"supera una velocità critica di 368\" e poi arriva a 324: contraddittorio; cappuccio e becco inutili"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il falco pellegrino a raggiungere quella velocità?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il falco pellegrino a raggiungere quella velocità?\nIl falco è un uccello rapace diffuso quasi in tutto il mondo.\nMebs ha cronometrato più volte un esemplare a velocità fra i 252 e i 324 chilometri all'ora.\nHangte ha calcolato che la velocità critica è da collocarsi fra i 368 e i 384 chilometri all'ora.\nQuindi la picchiata rende il falco pellegrino imbattibile.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "elenco di misure; la picchiata è solo nominata; RI diffuso in tutto il mondo"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI elenco di misure, la picchiata solo nominata alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il pesce pagliaccio vive negli anemoni?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il pesce pagliaccio vive con gli anemoni?\nGli anemoni hanno tentacoli velenosi che pungono chiunque si avvicini.\nQuesta resistenza è un esempio di simbiosi mutualistica dove entrambi si aiutano.\nGli anemoni offrono così un riparo sicuro grazie ai loro veleni.\nVivendo insieme, il pesce trova un luogo dove non viene attaccato.\nIn questo modo il pesce pagliaccio vive protetto dalle punture degli anemoni.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "NS \"Questa resistenza\" mai introdotta; il riparo però si capisce"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "NS \"Questa resistenza\" mai introdotta; finale ambiguo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il pesce pagliaccio vive negli anemoni?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i pesci pagliaccio vivono negli anemoni?\nHanno un rapporto di simbiosi mutualistica con questi animali marini.\nQuesta simbiosi permette al pesce di ottenere protezione dalle punture degli anemoni.\nIl pesce è detto anemone per il suo rapporto con gli anemoni.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "circolare: protetto dalle punture ma non dice che vantaggio ha; RI ultima frase"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "RI \"ottenere protezione dalle punture degli anemoni\": la protezione è dai predatori"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci vengono i crampi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché ci vengono i crampi ai muscoli?\nSpesso si produce troppa acidità all'interno delle fibre muscolari.\nQuesto crea uno squilibrio di liquidi e sali nel corpo.\nL'alterazione del livello di calcio rende i nervi troppo eccitati.\nI nervi si attivano in modo violento causando contrazioni improvvise.\nLe contrazioni involontarie dei muscoli formano il crampo.\nIn breve, lo squilibrio idro-elettrolitico scatena la contrazione muscolare.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "falso: l'acidità \"crea uno squilibrio di liquidi e sali\" è inventato (è la sudorazione)"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Questo crea uno squilibrio di liquidi e sali\": l'acidità non lo crea, viene dal sudore"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci vengono i crampi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché ci vengono i crampi?\nLa fatica muscolare altera il turnover del calcio.\nQuesto squilibrio rende la membrana neuronale instabile.\nLa stabilità è compromessa da un potenziale elettrico più alto del normale.\nIl muscolo si contrae involontariamente.\nI crampi sono contrazioni muscolari improvvise causate da squilibri nel corpo.",
+   "punti": 6.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "catena corretta ma tecnica, finale generico"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "catena giusta ma astratta e tecnica"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il latte fa male a chi è intollerante al lattosio?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il latte fa male a chi è intollerante al lattosio?\nIl corpo non produce abbastanza lattasi per digerire il lattosio presente nel latte.\nSenza questo enzima, il lattosio non viene idrolizzato in glucosio e galattosio.\nIl lattosio è un disaccaride presente negli alimenti.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 5.0,
+     "nota": "spiega l'enzima ma non perché fa male; RI \"Il lattosio è un disaccaride\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "RI finale sul disaccaride; causa chiara ma non dice i disturbi"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il latte fa male a chi è intollerante al lattosio?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il latte fa male a chi è intollerante al lattosio?\nLa carenza di lattasi dovuta a cause primarie o secondarie provoca sintomi clinici.\nNormalmente, dopo il consumo di lattosio, esso viene idrolizzato in glucosio e galattosio dall'enzima lattasi.\nLa presenza di lattosio non digerito provoca segni e sintomi clinici.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "giusto ma da manuale e in ordine invertito, sintomi ripetuti"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "frasi copiate in ordine poco logico, linguaggio da manuale"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il bruco a diventare farfalla?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il bruco nasce dall'uovo e mangia foglie con le robuste mandibole.\nIl suo corpo cresce troppo per la vecchia pelle, quindi deve mutare rivestimento diverse volte.\nQuando la pelle della pupa si lacera, fuoriesce faticosamente la farfalla.\nLa farfalla dispiega le ali e prende il volo.\nCosì il bruco diventa farfalla perché cresce, si trasforma e esce dall'involo.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "racconto quasi completo; IN \"involo\" per involucro; la pupa non è introdotta"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "IN \"esce dall'involo\": parola sbagliata per involucro; il resto è buono"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa il bruco a diventare farfalla?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa il bruco a diventare farfalla?\nLa larva nasce dall'uovo e si nutre di foglie con le robuste mandibole.\nIl suo corpo cresce e deve cambiare il rivestimento più volte.\nDispiega le ali e prende il volo.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "falso: la larva \"Dispiega le ali e prende il volo\": manca la pupa e la farfalla"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "salta la pupa: sembra che il bruco metta le ali da solo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ad agosto si vedono le stelle cadenti?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché ad agosto si vedono le stelle cadenti?\nLa Terra attraversa un flusso di detriti spaziali lasciati da una cometa.\nLa combustione crea scie luminose visibili ad occhio nudo.\nLo sciame è causato dalla cometa Swift-Tuttle.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "spiega detriti e combustione, ma la cometa è ripetuta in coda"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto ma non dice che i detriti entrano nell'atmosfera; la combustione arriva dal nulla"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ad agosto si vedono le stelle cadenti?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché ad agosto si vedono le stelle cadenti?\nLa Terra si muove nello spazio e incontra un gruppo di piccoli frammenti.\nQuesti frammenti provengono da una cometa chiamata Swift-Tuttle.\nSi osservano circa un centinaio di scie luminose ogni ora.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 5.5,
+     "nota": "scorre bene ma non dice perché i frammenti si illuminano"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 5.0,
+     "nota": "non dice che i frammenti bruciano nell'aria, manca il legame con le scie"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i cani hanno un fiuto così fine?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché i cani hanno un fiuto così fine?\nIl loro cervello possiede una corteccia olfattiva molto più grande di quella umana.\nIl corpo emette continuamente sostanze volatili che il fiuto raccoglie.\nIl cervello traduce queste informazioni in un'immagine olfattiva precisa.\nIl fiuto fine è dovuto alla specializzazione del cervello.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "NS \"Il corpo emette continuamente sostanze volatili\" (quale corpo?); finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "spiega con il cervello ma \"il corpo emette sostanze\" non si capisce di chi; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i cani hanno un fiuto così fine?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i cani hanno un fiuto così fine?\nIl loro cervello ha una corteccia olfattiva molto grande.\nQuesta parte è fondamentale per il senso dell'olfatto.\nIl fiuto è quindi molto sviluppato.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "corretto ma quasi circolare; RI \"Il fiuto è quindi molto sviluppato\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "corretto ma circolare e povero; RI \"Il fiuto è quindi molto sviluppato\""
+    }
+   ]
+  },
+  {
+   "caso": "Perché avviene uno tsunami?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché avviene uno tsunami?\nUn terremoto provoca uno spostamento improvviso di enormi masse d'acqua.\nQuesto movimento crea onde superficiali molto lunghe che si propagano in superficie.\nQuando l'onda raggiunge la costa, il fondale meno profondo si alza.\nL'acqua si solleva e si riversa violentemente nell'entroterra.\nIl termine tsunami indica proprio un'onda capace di superare le difese portuali.\nIn pratica, il maremoto diventa distruttivo proprio quando arriva vicino alla riva.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"il fondale meno profondo si alza\": è l'onda che si alza, non il fondale; RI sul termine tsunami"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"il fondale meno profondo si alza\": si alza l'onda, non il fondale; finale ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché avviene uno tsunami?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché avviene uno tsunami?\nUn terremoto provoca uno spostamento improvviso di grandi masse d'acqua.\nQuesta acqua si propaga in superficie creando onde molto lunghe.\nIn mare aperto le onde hanno ampiezza modesta e sono poco visibili.\nQuando l'acqua incontra il fondale meno profondo, si solleva e si riversa nell'entroterra.",
+   "punti": 7.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro e ordinato, manca una chiusura"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro e completo, ben ordinato"
+    }
+   ]
+  },
+  {
+   "caso": "Perché Mercurio ha tanti crateri?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Mercurio ha tanti crateri perché la sua superficie è rimasta invariata per miliardi di anni.\nLa superficie non è stata cancellata perché il pianeta non ha abbastanza energia interna.\nSi è raffreddato velocemente perché orbita molto vicino al Sole e riceve molta energia.\nGli asteroidi si sono accumulati senza essere cancellati dalla geologia.\nMercurio ha tanti crateri proprio perché la sua superficie è rimasta invariata per miliardi di anni.",
+   "punti": 2.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 2.5,
+     "nota": "\"Si è raffreddato velocemente perché orbita molto vicino al Sole e riceve molta energia\": assurdo; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 2.0,
+     "nota": "\"Si è raffreddato velocemente perché orbita molto vicino al Sole\" assurdo; \"asteroidi si sono accumulati\"; ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché Mercurio ha tanti crateri?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché Mercurio ha tanti crateri?\nLa sua superficie è rimasta geologicamente inattiva da miliardi di anni.\nQuesta onda d'urto ha convogliato gli impatti agli antipodi della superficie.\nCon il tempo, i crateri si accumulano senza essere cancellati.",
+   "punti": 2.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"Questa onda d'urto ha convogliato gli impatti agli antipodi\": inventato; NS (onda mai nominata)"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"Questa onda d'urto ha convogliato gli impatti agli antipodi\" inventato e senza antecedente; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma una valanga?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Ma come si forma una valanga?\nSi crea una grande quantità di neve che si accumula sul pendio.\nLa neve si accumula su un pendio molto ripido.\nUna valanga si forma quando la neve si stacca e scende velocemente giù per una montagna.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "accumulo detto due volte, non dice perché la neve si stacca"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "accumulo detto due volte, manca la causa del distacco"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma una valanga?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma una valanga?\nLa neve si accumula sui pendii.\nIl vento o le condizioni sfavorevoli agiscono sulla neve.\nLa neve ha una coesione minore rispetto al terreno.\nIl distacco della massa di neve può essere provocato da varie cause.\nCosì la neve si stacca dal pendio.\nUna valanga si forma quando la neve si stacca dal pendio e scende velocemente.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "a elenco e ripetitivo; RI \"può essere provocato da varie cause\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto ma cause generiche e finale ripetuto; RI \"varie cause\""
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un fossile?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un fossile si forma quando un organismo muore e viene sepolto rapidamente.\nQuesto rapido seppellimento avviene spesso con sabbia o fango che coprono il corpo.\nLa rapida copertura impedisce ai batteri e agli animali di distruggere i resti.\nIl risultato è un reperto che permette ai geologi di datare le rocce.\nQuesta trasformazione è rara ma fondamentale per capire la storia della Terra.",
+   "punti": 6.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "buon italiano, ma manca la trasformazione in pietra; finale RI"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "scorrevole ma non dice che i resti diventano pietra; RI sul finale"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un fossile?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma un fossile?\nUn animale o un vegetale muore.\nViene sepolto rapidamente dalla sabbia o dal fango.\nLa decomposizione e gli aggressori esterni vengono bloccati.\nIl materiale organico si trasforma in roccia.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "essenziale e completo, un po' telegrafico"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "passaggi chiari e in ordine, un po' secco"
+    }
+   ]
+  },
+  {
+   "caso": "Perché la frutta matura?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché la frutta matura?\nLa pianta produce etilene per superare ostacoli durante la crescita.\nL'accumulo esponenziale fa maturare tutti i frutti insieme contemporaneamente.\nSe raccolti acerbi, l'etilene dai frutti maturi li riattiva.\nI frutti acerbi ricevono così il segnale per trasformarsi.\nL'etilene si trasforma in legami semplici semplici.",
+   "punti": 2.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"L'etilene si trasforma in legami semplici semplici\": falso; NS"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"L'etilene si trasforma in legami semplici semplici\" falso e senza senso; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché la frutta matura?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché la frutta matura?\nLa pianta produce etilene durante la crescita per superare ostacoli.\nL'etilene si accumula e aumenta esponenzialmente, stimolando la maturazione.\nQuesto gas reagisce con i legami doppi dei frutti acerbi.\nLa reazione è esotermica e rilascia calore durante la trasformazione.\nL'etilene converte i legami doppi in legami semplici più stabili.\nCosì la frutta si completa e diventa matura.",
+   "punti": 2.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"Questo gas reagisce con i legami doppi dei frutti acerbi\": falso, chimica confusa"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"Questo gas reagisce con i legami doppi dei frutti acerbi\" inventato, chimica fuori posto"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa la birra?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Come si fa la birra?\nIl malto d'orzo contiene amido che si trasforma in zucchero.\nLa miscela di zucchero e acqua diventa il mosto da fermentare.\nDurante la fermentazione il mosto si lascia sedimentare e filtrare.\nIl risultato finale è una bevanda alcolica aromatizzata con luppolo.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Durante la fermentazione il mosto si lascia sedimentare e filtrare\": la filtrazione viene prima"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Durante la fermentazione il mosto si lascia sedimentare e filtrare\": la filtrazione viene prima"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa la birra?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si fa la birra?\nIl malto d'orzo contiene amido, una sostanza che può fermentare.\nL'amido si trasforma in zucchero, uno zucchero chiamato maltosio.\nIl risultato è la birra, una bevanda ottenuta dalla fermentazione.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "\"si trasforma in zucchero, uno zucchero\" goffo; mancano luppolo e lievito"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "mancano acqua, luppolo e passaggi; \"zucchero, uno zucchero\" ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il petrolio?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Immagina un oceano antico dove piante e animali si accumulano sotto la superficie.\nMillioni di anni fa questi resti vengono sepolti in profondità sotto strati di roccia.\nIl calore e la pressione della terra trasformano questa materia organica in una sostanza chiamata cherogene.\nQuando il cherogene viene riscaldato fino a 550 gradi, le sue molecole si rompono.\nCosì il petrolio è il risultato di una lenta trasformazione di antichi esseri viventi.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "\"il cherogene viene riscaldato fino a 550 gradi\": temperatura di un test di laboratorio"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.0,
+     "nota": "\"Quando il cherogene viene riscaldato fino a 550 gradi\": temperatura di un test di laboratorio"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il petrolio?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma il petrolio?\nLa materia organica si accumula nei sedimenti terrestri.\nQuesta materia viene sepolta a grandi profondità.\nIl calore e la pressione trasformano la materia organica in petrolio.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e corretto, un po' scarno"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "breve, chiaro e corretto"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il carbone?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il carbone è un combustibile fossile estratto da miniere sotterranee.\nSi forma prevalentemente da piante cresciute in ecosistemi paludosi.\nQueste piante muoiono e si decompongono in zone umide e fredde.\nQuesto processo continuo crea i carboni fossili che conosciamo oggi.\nLa sostanza torna sulla terra come pioggia acida.",
+   "punti": 2.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"La sostanza torna sulla terra come pioggia acida\": falso e fuori tema; NS"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 2.5,
+     "nota": "\"La sostanza torna sulla terra come pioggia acida\" falso e fuori tema; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il carbone?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma il carbone?\nLe piante crescono in zone paludose con clima umido.\nLa materia organica si accumula e si trasforma in torba.\nCon il tempo, la pressione e il calore trasformano la torba in carbone.",
+   "punti": 7.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "chiaro, tappe in ordine"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 8.0,
+     "nota": "chiaro, ordinato, completo"
+    }
+   ]
+  },
+  {
+   "caso": "Perché Urano è inclinato su un fianco?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Urano ruota quasi come se fosse sdraiato su un fianco.\nIl suo asse è inclinato di quasi novantasette gradi rispetto all'orbita.\nPer questo l'asse giace quasi perfettamente sul piano del suo viaggio.\nDi conseguenza il pianeta espone uno dei suoi poli al Sole per metà dell'anno.\nL'altro polo riceve la luce solare per l'altra metà del periodo di rivoluzione.\nQuesto crea stagioni estreme con un emisfero completamente illuminato o in ombra.\nIn pratica Urano passa metà del tempo con un polo rivolto verso il Sole.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "scorrevole ma non dà la causa; \"quasi novantasette\" impreciso (97,77); finale RI"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "\"quasi novantasette gradi\": sono 97,77, quasi novantotto; non dice la causa, ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché Urano è inclinato su un fianco?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché Urano ruota su un fianco?\nIl suo asse è inclinato di quasi 98 gradi rispetto all'orbita.\nQuesto asse giace quasi sul piano dell'orbita.\nDi conseguenza, uno dei poli si espong al Sole per metà del periodo di rivoluzione.\nL'estremizzazione delle fasi stagionali è il risultato di questa inclinazione.",
+   "punti": 3.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "IN \"espong\"; descrive l'inclinazione, non la causa"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.5,
+     "nota": "descrive l'inclinazione ma non la causa; \"si espong\"; IN"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il vischio cresce sugli alberi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il vischio si attacca agli alberi per nutrirsi.\nGrazie a questi nutrienti cresce lungo i rami nudi.\nIn inverno appare chiaramente perché le foglie dell'albero sono cadute.\nLa foglia verde mostra che produce anche la sua own energia.\nQuindi vive attaccandosi per prendere cibo ma fa anche la fotosintesi.\nGli estratti di vischio possono causare reazioni allergiche sulla pelle.",
+   "punti": 4.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "IN \"own\"; RI sulle reazioni allergiche"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 4.5,
+     "nota": "\"la sua own energia\" parola inglese; RI sulle allergie; IN"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il vischio cresce sugli alberi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il vischio cresce sugli alberi?\nIl vischio appartiene alla famiglia delle Santalacee.\nÈ un emiparassita che si aggancia ai rami degli alberi ospiti.\nOttiene nutrienti dalla pianta ospite per sopravvivere.\nLa sua presenza è più evidente in inverno quando l'albero non ha foglie.\nVive sugli alberi senza danneggiarli gravemente.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "risponde; RI sulla famiglia e sull'inverno; \"senza danneggiarli gravemente\" non è nella fonte"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "spiega il parassitismo; RI su famiglia e inverno"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma una grotta?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Una grotta è una cavità sotterranea che si forma quando l'acqua scioglie la roccia.\nL'acqua dell'aria si inacidisce e diventa un acido debole.\nQuesto acido incontra la roccia e inizia a scioglierla.\nLa presenza di acqua è essenziale per la formazione.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "semplice e chiaro; ultima frase RI"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "semplice e chiaro; ultima frase RI"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma una grotta?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma una grotta?\nL'acqua atmosferica si trasforma in acido carbonico grazie alla CO2 presente nell'aria.\nQuesta CO2 trasforma l'acqua in acido carbonico.\nL'acqua aggressiva intacca la roccia calcarea (CaCO3).\nLa roccia viene trasformata in idrocarbonato e asportata in soluzione.\nLe rocce vengono erose dalla soluzione acida.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "acido carbonico ripetuto due volte, tecnico; manca il vuoto che si allarga"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "acido carbonico detto due volte, formule, non arriva alla cavità"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i fagioli arricchiscono il terreno?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "I fagioli e simili hanno radici dove vive un batterio speciale.\nQuesto batterio è in grado di fissare l'azoto atmosferico.\nRendendo così la loro presenza fondamentale per gli agro-ecosistemi.\nIn agricoltura si usa proprio questa proprietà per concimare il terreno.\nI fagioli arricchiscono il terreno trasformando l'azoto dell'aria in nutrienti.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "spiega bene; NS \"Rendendo così la loro presenza fondamentale\" frase monca"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "buona spiegazione ma frase monca \"Rendendo così la loro presenza\"; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché i fagioli arricchiscono il terreno?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i fagioli arricchiscono il terreno?\nNe fanno parte, tra le altre, il fagiolo e la soia.\nSulle radici di queste piante c'è un batterio speciale.\nQuesto batterio è in grado di fissare l'azoto atmosferico.\nL'azoto fissato viene reso disponibile per il terreno.\nIl terreno si arricchisce di nutrienti essenziali.\nI fagioli arricchiscono il terreno perché fissano l'azoto atmosferico.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "NS \"Ne fanno parte, tra le altre, il fagiolo e la soia\"; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "\"Ne fanno parte, tra le altre\" senza soggetto; finale ripetuto; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa la carta?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La carta nasce trasformando fibre vegetali in fogli sottili.\nSi parte da materie prime unite per feltrazione.\nLe fibre vengono separate e lavate per pulirle.\nLa pasta vegetale viene pressata e asciugata.\nIl risultato finale è un foglio sottile.\nCosì la carta si fa trasformando fibre in fogli.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "ordine dei passaggi confuso, foglio sottile ripetuto tre volte"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "corretto ma ordine confuso e risultato ripetuto tre volte"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa la carta?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si fa la carta?\nSi prendono materie prime vegetali come la corteccia.\nLe fibre vengono separate e lavate per pulirle.\nLe fibre vengono unite per feltrazione e essiccate.\nCosì si ottengono fogli sottili.",
+   "punti": 7.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro e in ordine"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "passaggi chiari e in ordine"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un uragano?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un uragano nasce quando l'oceano caldo rilascia vapore che sale in aria.\nQuesto vapore condensa liberando calore che crea una depressione atmosferica.\nSull'oceano tropicale, tra i quindici gradi e l'equatore, la tempesta si intensifica.\nNell'ottobre 2005 si formò l'uragano Vince che raggiunse la terraferma in Spagna come tempesta tropicale.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "meccanismo spiegato; RI sull'uragano Vince"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "meccanismo discreto; RI sull'uragano Vince"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un uragano?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma un uragano?\nL'acqua superficiale è calda e umida, che rilascia calore all'aria.\nQuesto calore fa risalire vapore acqueo che si condensa, liberando energia.\nIl ciclone si forma sull'oceano tropicale, a circa 15° di latitudine dall'equatore.\nCon il tempo, il ciclone si sposta verso alte latitudini e si trasforma in un uragano.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"si sposta verso alte latitudini e si trasforma in un uragano\": capovolto, lì si esaurisce"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"si sposta verso alte latitudini e si trasforma in un uragano\": lì si esaurisce; \"acqua umida\""
+    }
+   ]
+  },
+  {
+   "caso": "Perché il mare è salato?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il mare è salato?\nI fiumi portano acqua dolce che diluisce i sali nel mare.\nI sali si concentrano sempre più nell'acqua.\nQuesto peso aiuta l'acqua a rimanere in superficie.",
+   "punti": 1.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.0,
+     "nota": "\"Questo peso aiuta l'acqua a rimanere in superficie\": inventato; NS"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 1.5,
+     "nota": "\"Questo peso aiuta l'acqua a rimanere in superficie\" falso; i fiumi diluiscono e poi i sali si concentrano; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il mare è salato?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il mare è salato?\nL'acqua evapora lasciando i sali nella soluzione acquosa.\nLa concentrazione di sale varia con l'apporto dei fiumi e l'evaporazione.\nLa proporzione tra i diversi sali rimane approssimativamente uguale.\nIl sale più abbondante è il cloruro di sodio, più comunemente detto \"sale da cucina\".",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "dati veri ma non dice da dove viene il sale; RI sulle proporzioni"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "cose vere ma non dice da dove viene il sale; RI sulle proporzioni"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa l'ornitorinco a trovare le prede?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "L'ornitorinco è un mammifero che nuota con gli occhi chiusi.\nTiene gli occhi chiusi per affidarsi solo agli altri sensi.\nIl suo becco molto sensibile gli permette di cacciare senza la vista.\nCattura anche pesci rilevando la loro elettricità corporea.\nQuesto senso raro chiamato elettrolocazione gli aiuta a localizzare le prede.\nCosì trova facilmente i suoi cibi mentre nuota.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Cattura anche pesci\": inventato; \"gli aiuta\" scorretto; occhi chiusi ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "spiega l'elettrolocazione; \"gli aiuta\" e \"i suoi cibi\" sgraziati, pesci non nella fonte"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa l'ornitorinco a trovare le prede?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa l'ornitorinco a trovare le prede?\nTiene gli occhi chiusi quando nuota, affidandosi interamente agli altri sensi.\nIl suo becco molto sensibile gli consente di cacciare il cibo senza dover usare la vista.\nPossiede un senso di elettrolocazione che gli permette di rilevare l'elettricità corporea della preda.\nCosì trova i vermi e le larve di insetti scavando nel letto del fiume.\nIn questo modo localizza la sua preda in parte rilevando la sua elettricità corporea.",
+   "punti": 6.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "completo ma elettricità ripetuta nel finale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "completo ma elettricità corporea ripetuta alla fine"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un fiordo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un fiordo si forma quando un ghiacciaio scolpisce una valle e poi si ritira.\nLa morena rimane sotto l'acqua, creando un ostacolo che riduce la profondità.\nI torrenti e lo scioglimento delle nevi aggiungono acqua dolce fredda sul fondo.\nLe pareti ripide dei fiordi offrono protezione alle attività di pesca.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "manca il mare che inonda la valle; RI su acqua dolce e pesca"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 5.0,
+     "nota": "non dice che il mare invade la valle; RI sulla pesca"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un fiordo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma un fiordo?\nUn ghiacciaio si espande e scolpisce una valle nella costa.\nIl ghiacciaio si ritira e lascia una morena di detriti.\nLa morena si trova sott'acqua e riduce la profondità dell'imbocco.\nL'acqua dolce e fredda scende sul fondo senza mescolarsi con il mare.\nLa stretta imboccatura e le pareti alte creano un porto naturale perfetto.\nUn fiordo è un braccio di mare che si insinua nella costa.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "ghiacciaio chiaro, poi RI su acqua dolce e porto; mare che entra solo accennato"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "ghiacciaio e valle bene, ma il mare che entra non è spiegato; RI su acqua dolce e porto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le puzzole puzzano?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché le puzzole puzzano?\nLa puzzola è un mammifero carnivoro che vive in tutta l'Europa.\nIl suo odore serve a delimitare il territorio.\nL'odore aiuta a segnalare il proprio territorio.",
+   "punti": 5.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "risponde ma territorio detto due volte; RI sull'Europa"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "risposta giusta ma territorio detto due volte; RI sull'Europa"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le puzzole puzzano?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le puzzole puzzano?\nLa puzzola è un mammifero carnivoro diffuso in tutta l'Europa.\nIn cattività le puzzole non emanano quasi tutto l'odore molesto.\nTale liquido non ha scopo difensivo, ma una funzione territoriale.\nLe puzzole emettono questo odore per delimitare il loro spazio.\nIn tal modo hanno ragione anche di animali di dimensioni maggiori.\nQuindi le puzzole puzzano per segnare il loro territorio.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"In tal modo hanno ragione anche di animali di dimensioni maggiori\": con l'odore è falso; NS"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"In tal modo hanno ragione anche di animali di dimensioni maggiori\": non c'entra con l'odore; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Perché gli orsi vanno in letargo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Gli orsi vanno in letargo per sopravvivere all'inverno quando il cibo è scarso.\nIn inverno le regioni fredde non offrono agli orsi abbastanza cibo.\nPer non morire di fame riducono le proprie funzioni vitali e si mettono in letargo.\nDurante la fase letargica la temperatura corporea dell'animale si abbassa notevolmente.\nLa temperatura scende fino a pochi gradi sopra lo zero.\nL'ipotermia permette loro di sopravvivere senza mangiare.\nCosì l'orso sopravvive all'inverno senza cercare cibo.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"La temperatura scende fino a pochi gradi sopra lo zero\": falso per gli orsi; il resto spiega bene"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"La temperatura scende fino a pochi gradi sopra lo zero\": non negli orsi; ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché gli orsi vanno in letargo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché gli orsi vanno in letargo?\nDurante la stagione fredda riducono le proprie funzioni vitali e rimangono in stato di quiescenza.\nIl letargo è un comportamento tipico di alcuni mammiferi e rettili.\nGli orsi bruni adulti non hanno timore di scontrarsi con altri predatori carnivori.\nPossono competere da soli con branchi di lupi e grandi felini, scacciandoli spesso dalle prede.\nDurante il letargo, la temperatura corporea dell'animale si abbassa.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "non dice perché; RI su lupi e grandi felini"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "non dice il perché; RI su lupi e felini"
+    }
+   ]
+  },
+  {
+   "caso": "Perché soffiano i monsoni?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il sole scalda terra e mare in modo diverso.\nQuesto crea pressioni diverse che fanno muovere l'aria.\nDi conseguenza i venti si invertono e cambiano direzione a seconda della stagione.\nI monsoni soffiano proprio per queste differenze di pressione tra terra e mare.",
+   "punti": 6.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "spiega la causa con chiarezza; attacco \"Perché il sole scalda\" monco"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "spiega bene la causa, manca però quando soffiano da mare o da terra"
+    }
+   ]
+  },
+  {
+   "caso": "Perché soffiano i monsoni?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché i monsoni soffiano?\nIl sole scalda l'entroterra asiatico, che diventa più caldo dell'oceano Indiano.\nRisucchia sotto di sé aria fresca e secca dall'interno dell'Asia.\nQuesta aria secca si sposta dalla terra verso il mare, creando il monsone invernale.\nIn estate, l'aria umida dall'oceano arriva sulla terra, causando le piogge.\nDi conseguenza si inverte anche la direzione dominante dei venti.\nSi formano così intensissime precipitazioni sui monti.",
+   "punti": 2.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"entroterra più caldo... creando il monsone invernale\": estate e inverno scambiati"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"Il sole scalda l'entroterra... risucchia aria secca dall'interno dell'Asia\": estate e inverno capovolti"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa il cioccolato?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il cioccolato nasce dai semi dell'albero del cacao.\nVengono tostati e macinati per ottenere la pasta di cacao.\nSi aggiungono zucchero e aromi per condirla.\nIl tutto viene fuso quasi a freddo per conservare il sapore.\nLa bevanda o la tavoletta si ottengono così.\nQuesta è la vera origine del dolce che tutti conoscono.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Il tutto viene fuso quasi a freddo\": contraddittorio e sbagliato; finale RI"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "\"fuso quasi a freddo\" si contraddice; ultima frase RI; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come si fa il cioccolato?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si fa il cioccolato?\nSi prendono i semi dell'albero del cacao.\nI semi vengono tostati e macinati per ottenere la pasta di cacao.\nAlla pasta si aggiungono ingredienti come lo zucchero.\nLa miscela viene lavorata quasi a freddo per creare il cioccolato.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "tappe chiare; \"quasi a freddo\" generalizza"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.5,
+     "nota": "passaggi chiari e in ordine"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il tartufo?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Il tartufo è un fungo commestibile che vive in natura.\nQuesto fungo si lega alle radici delle piante formando una connessione speciale.\nQuesta connessione permette al fungo di vivere all'interno del terreno.\nLa risposta è che il tartufo si forma in simbiosi con le radici.",
+   "punti": 5.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "dà la simbiosi ma vago; \"La risposta è che\" innaturale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "dice la simbiosi ma vago; \"La risposta è che\" goffo"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma il tartufo?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma il tartufo?\nIl Tuber magnatum è un fungo commestibile.\nQuesto fungo si lega alle radici delle piante in modo speciale.\nCosì si forma il tartufo bianco.",
+   "punti": 4.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.0,
+     "nota": "non spiega la formazione; \"in modo speciale\" vago; \"Così si forma\" vuoto"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "\"in modo speciale\" non spiega niente"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un delta di un fiume?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un delta si forma quando un fiume porta sedimenti in mare e questi si accumulano.\nIl fiume trasporta sedimenti grossolani verso il mare.\nQuando il fiume incontra l'acqua del mare, la corrente rallenta.\nL'acqua del mare è relativamente ferma e non spazza via i sedimenti.\nI sedimenti si depositano e si accumulano formando una nuova terra.\nCon il tempo, questi depositi creano una pianura chiamata delta.\nUn delta è un accumulo di sedimenti che si forma in un'area di foce.",
+   "punti": 7.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "spiega bene il rallentamento; definizione finale ripetuta"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 7.0,
+     "nota": "chiaro, spiega il rallentamento; ultima frase ripetuta"
+    }
+   ]
+  },
+  {
+   "caso": "Come si forma un delta di un fiume?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come si forma un delta di un fiume?\nUn fiume trasporta sedimenti terrigeni verso un bacino con acqua relativamente stazionaria.\nQuesti sedimenti si accumulano in un'area di foce dove l'acqua si incontra con la massa d'acqua stazionaria.\nL'accumulo di sedimenti crea un corpo sedimentario che si estende nella zona di foce.\nQuesto accumulo forma il delta fluviale.",
+   "punti": 5.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ma ripetitivo e da manuale"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "corretto ma accumulo e foce ripetuti, linguaggio da manuale"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le ortiche pungono?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché le ortiche pungono?\nL'ortica comune è una pianta erbacea perenne.\nPossiede peli che, quando si rompono, rilasciano un fluido.\nQuesto fluido causa bruciore e prurito sulla pelle.\nLa rottura dei peli fa uscire il liquido irritante.\nL'esatta formulazione della sostanza chimica non è completamente studiata.\nLe foglie sono alimento dei bruchi delle farfalle.\nIn sintesi, le ortiche pungono perché i loro peli rilasciano una sostanza bruciante.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "risponde; RI sui bruchi e sulla formulazione; peli ripetuti"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "spiega ma si ripete; RI sui bruchi e sulla formulazione"
+    }
+   ]
+  },
+  {
+   "caso": "Perché le ortiche pungono?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché le ortiche pungono?\nL'ortica comune ha dei peli sulla sua superficie.\nQuando questi peli si rompono, rilasciano un fluido.\nQuesto fluido è irritante e causa bruciore.\nInoltre provoca un forte prurito sulla pelle.\nQuindi l'ortica pungono perché il suo fluido irrita.",
+   "punti": 6.25,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.5,
+     "nota": "chiaro; errore \"l'ortica pungono\""
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "chiaro, ma \"l'ortica pungono\" sgrammaticato e finale ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci sono gli anni bisestili?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "",
+   "punti": 0.0,
+   "possibili": 10,
+   "motivo": "nessun copione prodotto: vale zero",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 0.0,
+     "nota": "nessun copione"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 0.0,
+     "nota": "nessun copione"
+    }
+   ]
+  },
+  {
+   "caso": "Perché ci sono gli anni bisestili?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché ci sono gli anni bisestili?\nPer correggere questo slittamento, si aggiungono anni bisestili.\nIl giorno in più viene inserito nel mese di febbraio.\nFebbraio diventa così lungo 29 giorni invece di 28.\nQuesto accorgimento serve a evitare lo slittamento delle stagioni.",
+   "punti": 4.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "NS \"Per correggere questo slittamento\" mai introdotto; non dice da dove nasce"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.0,
+     "nota": "\"questo slittamento\" mai introdotto, manca il perché dello scarto; NS"
+    }
+   ]
+  },
+  {
+   "caso": "Come nasce un'oasi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Un'oasi nasce quando si trova acqua in mezzo al deserto.\nQuesta risorsa permette di coltivare datteri, fichi e altre piante.\nLe palme alte vengono piantate prima per dare ombra agli alberi più bassi.\nQuesti ultimi creano un ambiente adatto per verdure e cereali.\nIl sistema protegge le piante dal sole diretto e usa bene l'acqua.\nCosì l'oasi diventa un punto verde vitale nel cuore del deserto.",
+   "punti": 5.75,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 5.5,
+     "nota": "scorrevole ma parla più di coltivazione che di nascita"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 1,
+     "voto": 6.0,
+     "nota": "scorrevole, ma più coltivazione che nascita"
+    }
+   ]
+  },
+  {
+   "caso": "Come nasce un'oasi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come nasce un'oasi?\nÈ un'area di vegetazione isolata in un deserto.\nDi solito circonda una sorgente o una fonte d'acqua naturale.\nLa coltivazione avviene in strati, con le palme da datteri come primo livello.\nQueste piante offrono ombra per gli alberi più bassi da frutta.\nGli alberi più bassi ospitano verdure e, se possibile, cereali.\nQuesto sistema minimizza la dispersione idrica e consente un utilizzo efficiente dell'acqua.",
+   "punti": 4.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "definizione e poi coltivazione, la nascita non è spiegata; RI"
+    },
+    {
+     "lettore": "b",
+     "falso": 0,
+     "spiega": 0,
+     "voto": 4.5,
+     "nota": "descrive l'oasi e le colture, non come nasce; \"È\" senza soggetto"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il canguro ha il marsupio?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "Perché il marsupio serve ai piccoli canguri?\nQuando nasce il piccolo pesa solo un grammo ed è lungo due centimetri.\nIl piccolo nasce troppo debole per vivere subito fuori dalla madre.\nLa femmina ha bisogno di un posto sicuro per farli crescere.\nIl marsupio è una tasca speciale che funge da incubatore.\nQuesto sistema permette di sostituire subito i cuccioli morti prematuramente.\nIl marsupio protegge i piccoli mentre si sviluppano lentamente.",
+   "punti": 4.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Questo sistema permette di sostituire subito i cuccioli morti\": non è il marsupio; domanda cambiata"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 4.0,
+     "nota": "\"Questo sistema permette di sostituire subito i cuccioli morti\": è la nascita ritardata, non il marsupio"
+    }
+   ]
+  },
+  {
+   "caso": "Perché il canguro ha il marsupio?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Perché il canguro ha il marsupio?\nIl piccolo nasce pesando solo un grammo.\nLa femmina ha bisogno di un posto sicuro.\nIl marsupio è quel posto che protegge i cuccioli.\nQuesto sistema permette la sostituzione immediata dei nati morti.\nQuindi il marsupio serve a proteggere i piccoli mentre si sviluppano lentamente.",
+   "punti": 3.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"Questo sistema permette la sostituzione immediata dei nati morti\": falso; NS"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 1,
+     "voto": 3.5,
+     "nota": "\"Questo sistema permette la sostituzione immediata dei nati morti\": non è il marsupio, e non sono nati morti"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa la venere acchiappamosche a chiudersi?",
+   "categoria": "copioni",
+   "modello": "base",
+   "prova": 0,
+   "risposta": "La venere acchiappamosche si chiude perché le sue foglie hanno una forma speciale.\nLe foglie ricordano una bocca piena di denti affilati.\nQuesta forma particolare permette alla pianta di muoversi velocemente.\nLa venere acchiappamosche si chiude perché le foglie sembrano una bocca pronta a catturare.",
+   "punti": 2.5,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": false,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"si chiude perché le foglie sembrano una bocca\": causa inventata e ripetuta"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 2.5,
+     "nota": "\"si chiude perché le foglie sembrano una bocca\" causa inventata; ripetuto"
+    }
+   ]
+  },
+  {
+   "caso": "Come fa la venere acchiappamosche a chiudersi?",
+   "categoria": "copioni",
+   "modello": "migliorato",
+   "prova": 0,
+   "risposta": "Come fa la venere acchiappamosche a chiudersi?\nLe sue foglie hanno una forma speciale che ricorda una bocca.\nQueste foglie possiedono denti acuminati per catturare le prede.\nGrazie a questa forma, la pianta compie rapidi movimenti.\nIl movimento rapido fa chiudere la trappola.\nLa venere acchiappamosche si chiude perché le sue foglie hanno una forma speciale che le permette di muoversi velocemente.",
+   "punti": 3.0,
+   "possibili": 10,
+   "motivo": "media dei voti dei due lettori",
+   "secondi": null,
+   "intero": true,
+   "letture": [
+    {
+     "lettore": "a",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"Grazie a questa forma, la pianta compie rapidi movimenti\": causa inventata; finale ripetuto"
+    },
+    {
+     "lettore": "b",
+     "falso": 1,
+     "spiega": 0,
+     "voto": 3.0,
+     "nota": "\"Grazie a questa forma, la pianta compie rapidi movimenti\": la forma non causa il movimento; ripetuto"
+    }
+   ]
+  }
+ ],
+ "stato": "finita",
+ "storica": {
+  "titolo": "Il migliorato NON ha passato l'esame P5: 2 criteri su 4",
+  "testo": "Servivano tutti e quattro i criteri, scritti prima di avere le risposte. In uso resta la base. L'adattatore scrive meno cose false e più copioni interi, ma non è preferito in modo chiaro da tutti e due i lettori e per i lettori risponde alla domanda un po' meno spesso: un calo che può essere un caso, ma il criterio chiedeva di non calare.",
+  "criteri": [
+   {
+    "nome": "Copioni con una cosa falsa",
+    "chiede": "al massimo 10 punti in più della base, anche nel caso peggiore (95%)",
+    "base": "30 e 30",
+    "migliorato": "17 e 16",
+    "dettaglio": "differenza -15,0 punti, caso peggiore -5,6",
+    "passa": true
+   },
+   {
+    "nome": "Copioni interi",
+    "chiede": "più della base, p sotto 0,05",
+    "base": "17",
+    "migliorato": "43",
+    "dettaglio": "guadagnati 37, persi 11, p 0,0002",
+    "passa": true
+   },
+   {
+    "nome": "Copioni preferiti",
+    "chiede": "più della base per tutti e due i lettori, p sotto 0,05",
+    "base": "37 e 33",
+    "migliorato": "50 e 53",
+    "dettaglio": "p 0,198 e 0,040",
+    "passa": false
+   },
+   {
+    "nome": "Copioni che rispondono alla domanda",
+    "chiede": "non meno della base per tutti e due i lettori",
+    "base": "61 e 64",
+    "migliorato": "55 e 59",
+    "dettaglio": "",
+    "passa": false
+   }
+  ],
+  "fonti": {
+   "p5_temi.json": "a431662b8ac71bb10452baf23ccab2b8eb383befd300c5157e8d701f3b71bb07",
+   "risposte/p5_ctrl_base.json": "c031f1f73dfbd18ce1df6f8db2ac6fa1b90d5c8fad2d0cca86e2616d2116da31",
+   "risposte/p5_ctrl_maestro.json": "5ef672ac041a6807a89c006ab5664d3cfe2c142a163d71a884a392aacb2a2337",
+   "cieco/p5_1/foglio.txt": "36881bf5de95c9e351014a4070c189b0fe78d3d7b0839e54ab7a1b309a54e9d0",
+   "cieco/p5_1/chiave.json": "aff1ba0fd32e1369690da576c33717ba18d978c0693a3268d63ca5e1d04a2d18",
+   "cieco/p5_1/voti-a.txt": "9663754dab3c831835562c19e5470ae0ec453c53824fb93d6cad7de91f41ff3d",
+   "cieco/p5_1/voti-b.txt": "d8d54bfb90f1700e0b4823183ca18f8439d4be17d285dd760eba95cd71991db4",
+   "cieco/p5_2/foglio.txt": "b82295c9ad3e11c31f67aad7cc72d020c037fc18d629ff61a44bf4bf8d3ee37a",
+   "cieco/p5_2/chiave.json": "ead0028fa59406274d8e48bf0dd40d8f31be87eb4a966587d48ac33c7816095d",
+   "cieco/p5_2/voti-a.txt": "4945a71c8cd90b0bba98df3518296cb556545c5cfa6ad8171409ac872e899840",
+   "cieco/p5_2/voti-b.txt": "b387ec07a382f0f28541ee7d808c758b0d2d804e8cafc4b050b331f0a7a58568",
+   "cieco/p5_3/foglio.txt": "c26b93cde2b95e81691f46368bc38f1ceb69a8c02721299097ce846101563d9a",
+   "cieco/p5_3/chiave.json": "254f08452e1ba9838ba9833c587ce1edad3253a07c64355edf35900d93d786b2",
+   "cieco/p5_3/voti-a.txt": "9fe40faca416608521445276314ff8777fd7bb9f7691f774684d29ac14c2cddb",
+   "cieco/p5_3/voti-b.txt": "271de1a7926fcf2847f93dc7ca64ad08e9693684a899edca1339c8aa62b00a31"
+  },
+  "limiti": [
+   "I lettori sono due modelli, non due persone. Sui falsi sono d'accordo in 169 testi su 180.",
+   "Quando scrive il migliorato, il controllo delle frasi lo fa comunque la base.",
+   "\"Copioni interi\": nessun dubbio segnalato e nessuna frase tolta dal controllo.",
+   "Due temi della base (Perché ci viene la febbre?, Perché ci sono gli anni bisestili?) sono senza copione: contano zero falsi, voto zero, non rispondono.",
+   "I voti da 0 a 10 non erano fra i quattro criteri: servono solo a leggere le schede, non a decidere.",
+   "Seme, temperatura e tempi di ogni risposta non sono nei file dell'esame importati: non misurato."
+  ]
+ }
+}

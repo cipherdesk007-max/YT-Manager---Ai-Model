@@ -1,0 +1,53 @@
+[
+ {
+  "id": "base-1.0",
+  "nome": "Qwen3.5 4B, base",
+  "genitore": null,
+  "dati": null,
+  "passo": null,
+  "impronta": null,
+  "esito": "in uso",
+  "note": "Il modello di partenza, non modificato. Apache 2.0. Revisione usata nell'esame P5: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a."
+ },
+ {
+  "id": "maestro-76",
+  "nome": "Adattatore \"maestro\", passo 76",
+  "genitore": "base-1.0",
+  "dati": "v1",
+  "passo": 76,
+  "altre_impronte": [
+   "effdef79dda7f1d84fd82b7fa5a94611ee33b15b5aa6793c398e74fc139c1fbe",
+   "80938951e65dbf0ccf2119f37fe43ead8bffd182fe47d42267bca8c23806d245",
+   "1ccc14993b8b499ded204fcb5fca82dc6329e68a7f0dbea1a0d7ce88baf618a0",
+   "39e7799d5c582574b5b4bf8b7add8eee2312f856f311d070e5a0ad2a221dd449"
+  ],
+  "impronta": "ecf5e34faacaf377d4144d80f4f3553c84f41817a5fa4998a5478f48342c3947",
+  "esito": "non passa",
+  "note": "27/12/2026. NON ha passato l'esame P5: 2 criteri su 4. L'impronta è del file salvato. Le altre, tutte dello stesso adattatore: il file misurato nell'esame (effdef79), quello per llama.cpp (80938951) e i due formati per Mac e iPhone (1ccc1499, 39e7799d).",
+  "impronte_pesi": [
+   "aa0dae777067d585393f47e38e1a7721d8f2bb43cce8515b08d15315d568094e",
+   "b2ca75bb43e3cb6fa2d89228f80798eb2d760d715de2940e9a45c2652e70559c",
+   "99d95d935be7522442da7765451d1e692c8e79ea72f7a25b3f7adfd6f0104493"
+  ]
+ },
+ {
+  "id": "mano-96",
+  "nome": "Prova del 26/12, passo 96",
+  "genitore": "base-1.0",
+  "dati": null,
+  "passo": 96,
+  "impronta": null,
+  "esito": "escluso",
+  "note": "Esempi scritti a mano da un modello non ammesso: non si consegna, qualunque sia il risultato."
+ },
+ {
+  "id": "iniziale-2b-01",
+  "nome": "Adattatore iniziale per il 2B",
+  "genitore": null,
+  "dati": null,
+  "passo": null,
+  "impronta": "cefe2c6767a1d1ace405316de899835f917e8f7e08d9273d6c20f82c05e8d02e",
+  "esito": "escluso",
+  "note": "25/12/2026, sopra Qwen3.5 2B e non 4B: con questa base non può gareggiare. Esempi scritti da un modello non ammesso. Nella prima lettura non migliorava il 2B."
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "versione": "v1",
+ "righe": {
+  "train": 152,
+  "dev": 17
+ },
+ "origine": "Risposte scritte da Qwen3.6 35B-A3B su frasi di Wikipedia in italiano (dump 20231101), filtrate da maestro.py. Ramo lavori/modello, training/fatti/maestro.",
+ "licenza": "Modello Apache 2.0; frasi di Wikipedia CC BY-SA, da citare",
+ "impronte": {
+  "train.jsonl": "8afb8be8a5990c6ab0cf63386eb95c3aef40d41c589ac691faaad05978f4e4ee",
+  "dev.jsonl": "25bb229c15dd53f2b83db0082496b708e356fde65ff2606a73248064f0bd1a30"
+ },
+ "genitore": null
+}

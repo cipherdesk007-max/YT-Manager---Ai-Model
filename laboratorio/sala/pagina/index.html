@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="gettone" content="%GETTONE%">
+<title>Sala gara</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23257de0' d='M2 3h5v10H2z'/%3E%3Cpath fill='%23f47230' d='M9 6h5v7H9z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/sala.css">
+<script src="/sala.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Sala gara</h1>
+  <nav aria-label="Sezioni">
+    <a href="#gara">Gara</a><a href="#risultati">Risultati</a><a href="#confronta">Confronta</a><a href="#addestramento">Addestramento</a><a href="#versioni">Versioni e dati</a><a href="#impostazioni">Impostazioni</a>
+  </nav>
+</header>
+<div id="avviso" role="status" aria-live="polite" hidden></div>
+<main>
+<noscript><p>Per usare Sala gara serve JavaScript.</p></noscript>
+
+<section id="gara">
+  <div id="rotte"></div>
+  <p class="nota" id="n-rimasto" hidden>L'altra volta Sala gara si era chiusa di colpo e il suo motore era rimasto acceso: è stato spento.</p>
+  <div id="corso"></div>
+  <h2>Nuova gara</h2>
+  <p class="nota">I due modelli rispondono alle stesse domande, uno dopo l'altro. Puoi fermare e riprendere quando vuoi: le risposte già date restano.</p>
+  <form id="f-gara">
+    <label>Esame <select name="esame"></select></label>
+    <p class="nota" id="n-esame"></p>
+    <fieldset><legend>Chi gareggia</legend>
+      <label class="riga"><input type="checkbox" name="base" checked> <i class="b"></i> Base</label>
+      <label class="riga"><input type="checkbox" name="migliorato" checked> <i class="m"></i> Migliorato</label>
+    </fieldset>
+    <label>Versione migliorata <select name="versione"></select></label>
+    <p class="nota" id="n-versione"></p>
+    <details><summary>Regolazioni</summary>
+      <div class="griglia">
+        <label>Seme <input name="seme" type="number" value="42" min="0" max="2147483000"></label>
+        <label>Temperatura <input name="temperatura" type="number" value="0" min="0" max="2" step="0.1"></label>
+        <label>Lunghezza massima (token) <input name="max_token" type="number" value="1024" min="16" max="8192"></label>
+        <label>Ripetizioni <input name="prove" type="number" value="1" min="1" max="5"></label>
+      </div>
+      <p class="nota">Con temperatura 0 il modello ripete quasi sempre la stessa risposta: le ripetizioni servono solo con una temperatura più alta.</p>
+    </details>
+    <button class="forte">Avvia la gara</button>
+  </form>
+
+  <h2>Fai una domanda</h2>
+  <p class="nota">Una prova libera, senza punti.</p>
+  <form id="f-domanda">
+    <label>Domanda <textarea name="testo" rows="3" maxlength="20000"></textarea></label>
+    <label>Chi risponde <select name="chi"><option value="base">Base</option><option value="migliorato">Migliorato</option><option value="due">Tutti e due</option></select></label>
+    <button>Chiedi</button>
+  </form>
+  <div id="risposta"></div>
+</section>
+
+<section id="risultati">
+  <label class="scelta">Gara <select id="s-risultati"></select></label>
+  <div id="esito"></div>
+</section>
+
+<section id="confronta">
+  <label class="scelta">Gara <select id="s-confronta"></select></label>
+  <div class="modi" role="group" aria-label="Come confrontare"><button id="b-vista" aria-pressed="true">Fianco a fianco</button><button id="b-cieca" aria-pressed="false">Alla cieca</button></div>
+  <div id="filtri" class="griglia">
+    <label>Categoria <select id="s-categoria"></select></label>
+    <label>Mostra <select id="s-quali"><option value="tutte">Tutte le domande</option><option value="diverse">Solo dove i punti sono diversi</option><option value="meglio">Meglio il migliorato</option><option value="peggio">Meglio la base</option><option value="senza">Senza punteggio</option></select></label>
+  </div>
+  <div id="confronto"></div>
+</section>
+
+<section id="addestramento">
+  <div id="corse"></div>
+  <h2>Segui un addestramento</h2>
+  <form id="f-registro">
+    <label>File del registro <input name="registro" placeholder="/percorso/addestramento.log" autocapitalize="off" spellcheck="false"></label>
+    <p class="nota">È il file che il programma di addestramento scrive mentre lavora. Sala gara lo legge soltanto.</p>
+    <button>Segui</button>
+  </form>
+</section>
+
+<section id="versioni">
+  <h2>Versioni del modello</h2>
+  <div id="uso"></div>
+  <div id="l-versioni"></div>
+  <details><summary>Aggiungi una versione</summary>
+  <form id="f-versione">
+    <label>Nome <input name="nome" maxlength="100"></label>
+    <label>File del modello o dell'adattatore <input name="file" placeholder="/percorso/adattatore.gguf" autocapitalize="off" spellcheck="false"></label>
+    <div class="griglia"><label>Nata da <select name="genitore"></select></label><label>Dati usati <select name="dati"></select></label><label>Passo <input name="passo" type="number" min="0"></label></div>
+    <label>Note <input name="note" maxlength="500"></label>
+    <button>Aggiungi</button>
+  </form></details>
+  <h2>Dati per addestrare</h2>
+  <div id="l-dati"></div>
+  <p><button id="b-doppioni">Cerca domande d'esame negli esempi</button></p>
+  <div id="doppioni"></div>
+  <details><summary>Aggiungi un dataset</summary>
+  <form id="f-dati">
+    <label>File .jsonl <input name="file" type="file" accept=".jsonl"></label>
+    <label>Da dove viene <input name="origine" maxlength="500"></label>
+    <label>Licenza <input name="licenza" maxlength="200"></label>
+    <label>Nato da <select name="genitore"></select></label>
+    <button>Aggiungi</button>
+  </form></details>
+</section>
+
+<section id="impostazioni">
+  <h2>Dove rispondono i modelli</h2>
+  <form id="f-impostazioni">
+    <fieldset><legend>Chi accende i modelli</legend>
+      <label class="riga"><input type="radio" name="motore" value="automatico"> Sala gara: un motore solo, con la base e l'adattatore</label>
+      <label class="riga"><input type="radio" name="motore" value="a mano"> Io: i server sono già accesi</label>
+    </fieldset>
+    <div id="auto">
+      <label>File del modello base (.gguf) <input name="file_base" autocapitalize="off" spellcheck="false"></label>
+      <label>File dell'adattatore (.gguf) <input name="file_adattatore" autocapitalize="off" spellcheck="false"></label>
+      <label>Programma llama-server (vuoto: lo cerco io) <input name="programma" autocapitalize="off" spellcheck="false"></label>
+    </div>
+    <div id="mano" class="griglia">
+      <label>Indirizzo della base <input name="indirizzo_base" autocapitalize="off" spellcheck="false"></label>
+      <label>Indirizzo del migliorato <input name="indirizzo_migliorato" autocapitalize="off" spellcheck="false"></label>
+    </div>
+    <p class="nota" id="n-mano">Lo stesso indirizzo va bene se il server ha caricato anche l'adattatore. Con due server e poca memoria: accendi quello della base, fai la gara, spegnilo quando te lo chiede, accendi l'altro e premi Riprendi.</p>
+    <p class="bottoni"><button class="forte">Salva</button> <button type="button" id="b-motore"></button> <button type="button" id="b-prova">Prova il collegamento</button></p>
+  </form>
+  <div id="prova"></div>
+  <h2>Porta qui un file</h2>
+  <form id="f-esame"><label>Esame (.jsonl) <input name="file" type="file" accept=".jsonl"></label><button>Aggiungi esame</button></form>
+  <form id="f-importa"><label>Gara fatta su un'altra macchina (.json) <input name="file" type="file" accept=".json"></label><button>Aggiungi gara</button></form>
+  <h2>Chiudi</h2>
+  <p class="nota">Ferma la gara in corso, spegne il motore acceso da Sala gara e chiude il programma.</p>
+  <button id="b-chiudi">Chiudi Sala gara</button>
+</section>
+</main>
+</body>
+</html>
