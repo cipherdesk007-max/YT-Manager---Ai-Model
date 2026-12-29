@@ -48,6 +48,7 @@ Le copie stanno nella release [`modelli-1`](https://github.com/cipherdesk007-max
 | Disegnare | [Bonsai Image 4B](https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit) di Prism ML, da FLUX.2 klein 4B | iPhone | 3,9 GB | Apache 2.0 |
 | Trasformare un disegno in oggetto 3D | [TripoSplat](https://huggingface.co/VAST-AI/TripoSplat) di VAST, con DINOv3 di Meta | iPhone | 3,0 GB | MIT; DINOv3 License |
 | Parlare | [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) di Supertone | iPhone e Mac | 0,4 GB | OpenRAIL-M |
+| Testi, versione grande (facoltativa) | [Bonsai 2 9B](https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-mlx-2bit) di Prism ML, da Qwen3.5 9B. Created using Bonsai by Prism ML | iPhone | 3,5 GB | Apache 2.0 |
 | Testi sul Mac | [Qwen3.5 4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) e [9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF), convertiti da Unsloth | Mac | 2,7 e 5,7 GB | Apache 2.0 |
 
 I testi delle licenze sono in [`licenze/`](licenze) e nella release. Quella della voce (OpenRAIL-M) ha limiti d'uso che valgono per chiunque la usi: per esempio, non si diffonde una voce generata senza dire che è generata.

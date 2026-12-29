@@ -13,6 +13,9 @@ MODELLI = {
     # la rete che scolpisce (nell'app: Store/ScultoreModello.swift). DINOv3 vuole la sua licenza insieme ai pesi: si carica sotto. Idol Turbo resta su Hugging Face: l'app non lo usa di serie
     "scultura": dict(repo="VAST-AI/TripoSplat", rev="56a96e603204ec410c4da60c13ea4fa09a2169a9", licenza="TripoSplat: MIT (LICENZA-TripoSplat-MIT.txt); dino_v3_vit_h: DINOv3 License di Meta (LICENZA-DINOv3-Meta.txt)", base="TripoSplat di VAST; gli occhi sono DINOv3 di Meta",
                      solo=("clip_vision/dino_v3_vit_h.safetensors", "diffusion_models/triposplat_fp16.safetensors", "vae/triposplat_vae_decoder_fp16.safetensors")),
+    # facoltativo, si sceglie nell'app. Senza mtp/ e senza i programmi di prova: l'app non li usa
+    "testo9b": dict(repo="prism-ml/Ternary-Bonsai-2-9B-mlx-2bit", rev="f4e28a59531731c41b6dfac88cf271bd58f0a287", licenza="Apache 2.0", base="Created using Bonsai by Prism ML; da Qwen3.5 9B di Qwen",
+                    solo=("LICENSE", "NOTICE.txt", "config.json", "generation_config.json", "chat_template.jinja", "tokenizer_config.json", "tokenizer.json", "model.safetensors")),
     # quelli del programma per il Mac (nel progetto dell'app: training/pc/studio/pezzi.py): stesse revisioni
     "mac-testo4b": dict(repo="unsloth/Qwen3.5-4B-GGUF", rev="e87f176479d0855a907a41277aca2f8ee7a09523", licenza="Apache 2.0", base="Qwen3.5 4B di Qwen, convertito in GGUF da Unsloth", solo=("Qwen3.5-4B-Q4_K_M.gguf",)),
     "mac-testo9b": dict(repo="unsloth/Qwen3.5-9B-GGUF", rev="3885219b6810b007914f3a7950a8d1b469d598a5", licenza="Apache 2.0", base="Qwen3.5 9B di Qwen, convertito in GGUF da Unsloth", solo=("Qwen3.5-9B-Q4_K_M.gguf",)),
@@ -57,7 +60,7 @@ def main(d):
         elenco[nome] = dict(base=m["base"], licenza=m["licenza"], origine=f"https://huggingface.co/{m['repo']}/tree/{m['rev']}", byte=sum(f["byte"] for f in file), file=file)
     j = os.path.join(d, "modelli.json"); open(j, "w").write(json.dumps(elenco, indent=1, ensure_ascii=False) + "\n")
     gh("release", "upload", TAG, j, "--clobber")
-    gh("release", "edit", TAG, "--notes", "Copie dei modelli aperti usati dall'app e dal programma Mac. Non sono nostri: autori, origine e licenza di ognuno in modelli.json e nei file LICENSE.")
+    gh("release", "edit", TAG, "--notes", "I modelli di partenza di YT Manager AI, copiati come li hanno pubblicati i loro autori. Autori, origine e licenza di ognuno in modelli.json e nei file LICENSE.")
     # si ricontrolla quello che e' davvero pubblicato
     su = {a["name"]: a["size"] for a in json.loads(gh("release", "view", TAG, "--json", "assets", capture_output=True).stdout)["assets"]}
     for m in elenco.values():
