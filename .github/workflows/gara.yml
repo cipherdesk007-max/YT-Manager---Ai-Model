@@ -4,7 +4,6 @@ name: Gara
 on:
   push:
     branches: ["gara/**"]
-    paths-ignore: ["risultati/**"]
 permissions:
   contents: read
 env:
