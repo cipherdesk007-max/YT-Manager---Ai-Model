@@ -10,12 +10,22 @@ Gira tutta sui propri dispositivi, senza server.
 
 *Figure disegnate dal modello che l'app usa, prima di diventare scene 3D.*
 
-## A che punto siamo
+## La nostra AI
+
+Partiamo da un modello aperto e lo trasformiamo in uno nostro, fatto per un lavoro solo: **usare YT Manager AI e fare video che spiegano bene**.
+
+Che cosa cambia rispetto alla base:
+
+- **conosce i comandi dell'app**: quali figure disegnare, come metterle insieme, quale movimento far partire;
+- **passa dalla frase alla scena giusta**, su qualsiasi argomento;
+- **spiega fino alla fine** in 60-90 secondi, con i fatti presi dalle fonti;
+- **controlla il proprio lavoro**: guarda ogni scena, trova quella sbagliata e la rifà;
+- **impara dai video approvati** da chi la usa.
 
 | Versione | Che cos'è | Stato |
 |---|---|---|
-| **1.0** | Il modello di base (Qwen3.5 4B), guidato dalle istruzioni e dai controlli dell'app | in uso |
-| **2.0** | La nostra versione, specializzata nel fare video: comandi dell'app, scelta delle figure, spiegazioni complete | in preparazione |
+| **1.0** | La base (Qwen3.5 4B), guidata dalle istruzioni e dai controlli scritti per l'app | in uso |
+| **2.0** | **La nostra**: la base modificata e addestrata sui comandi dell'app finita | in lavorazione |
 
 Una versione nuova esce solo se batte quella in uso su argomenti mai visti, con i criteri scritti prima della prova.
 
@@ -27,9 +37,9 @@ Una versione nuova esce solo se batte quella in uso su argomenti mai visti, con 
 
 Non serve reinstallare l'app.
 
-## I modelli
+## I modelli di partenza
 
-Le copie stanno nella release [`modelli-1`](https://github.com/cipherdesk007-max/YT-Manager---Ai-Model/releases/tag/modelli-1), con l'elenco in `modelli.json`. **Non sono nostri**: sono modelli aperti, copiati senza modifiche.
+Le copie stanno nella release [`modelli-1`](https://github.com/cipherdesk007-max/YT-Manager---Ai-Model/releases/tag/modelli-1), con l'elenco in `modelli.json`. Sono i modelli aperti da cui partiamo, ognuno col suo autore e la sua licenza: in quella release sono ancora gli originali. Le nostre versioni modificate avranno una release propria (`ai-2.0`, `ai-2.1`...), con scritto che cosa è cambiato.
 
 | Serve a | Modello | Dove gira | Peso | Licenza |
 |---|---|---|---|---|
