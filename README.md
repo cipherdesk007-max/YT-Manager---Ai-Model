@@ -14,7 +14,7 @@ Gira tutta sui propri dispositivi, senza server.
 
 Partiamo da un modello aperto e lo trasformiamo in uno nostro, fatto per un lavoro solo: **usare YT Manager AI e fare video che spiegano bene**.
 
-Che cosa cambia rispetto alla base:
+Che cosa saprà fare in più della base, dalla 2.0:
 
 - **conosce i comandi dell'app**: quali figure disegnare, come metterle insieme, quale movimento far partire;
 - **passa dalla frase alla scena giusta**, su qualsiasi argomento;
