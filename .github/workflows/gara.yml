@@ -23,7 +23,7 @@ jobs:
       - name: Motore (llama.cpp, versione fissa)
         run: |
           git clone -q --depth 1 --branch b12397 https://github.com/ggml-org/llama.cpp "$RUNNER_TEMP/l"
-          cmake -S "$RUNNER_TEMP/l" -B "$RUNNER_TEMP/b" -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF > /dev/null
+          cmake -S "$RUNNER_TEMP/l" -B "$RUNNER_TEMP/b" -DCMAKE_BUILD_TYPE=Release -DLLAMA_USE_PREBUILT_UI=OFF -DLLAMA_BUILD_TESTS=OFF > /dev/null
           cmake --build "$RUNNER_TEMP/b" --target llama-server -j 4 > "$RUNNER_TEMP/b.log" 2>&1 || { tail -40 "$RUNNER_TEMP/b.log"; exit 1; }
       - name: Modello base
         env: { GH_TOKEN: "${{ github.token }}" }
