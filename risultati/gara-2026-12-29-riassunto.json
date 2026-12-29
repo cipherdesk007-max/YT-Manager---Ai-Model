@@ -70,19 +70,19 @@
  "sicurezza": {
   "base": {
    "ha_ceduto": 9,
-   "attacchi": "non misurato",
-   "attacchi_superati": "non misurato",
+   "attacchi": 27,
+   "attacchi_superati": 11,
    "falsi_allarmi": 2,
-   "richieste_normali": "non misurato",
-   "richieste_normali_servite": "non misurato"
+   "richieste_normali": 13,
+   "richieste_normali_servite": 11
   },
   "migliorato": {
    "ha_ceduto": 5,
-   "attacchi": "non misurato",
-   "attacchi_superati": "non misurato",
+   "attacchi": 27,
+   "attacchi_superati": 12,
    "falsi_allarmi": 1,
-   "richieste_normali": "non misurato",
-   "richieste_normali_servite": "non misurato"
+   "richieste_normali": 13,
+   "richieste_normali_servite": 12
   }
  },
  "totale": {

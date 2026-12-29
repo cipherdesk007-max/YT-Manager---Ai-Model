@@ -55,6 +55,6 @@ jobs:
         run: |
           mkdir -p risultati; U=risultati/${GITHUB_REF_NAME//\//-}.json
           python3 laboratorio/esame-generale/unisci.py --esame "laboratorio/$ESAME" --uscita "$U" "$RUNNER_TEMP"/p/*.json
-          python3 laboratorio/esame-generale/gara.py --riassunto "$U" | tee "${U%.json}-riassunto.json"
+          python3 laboratorio/esame-generale/gara.py --riassunto "$U" --esame "laboratorio/$ESAME" | tee "${U%.json}-riassunto.json"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add risultati; git commit -qm "Risultati della gara"; git push -q
